@@ -57,69 +57,165 @@
   {
     "gameId": "401937104",
     "date": "2026-12-08T00:30Z",
-    "status": "STATUS_IN_PROGRESS",
+    "status": "STATUS_FINAL",
     "homeTeam": {
       "id": "28",
       "name": "Toronto Raptors",
       "abbreviation": "TOR",
-      "score": "95",
-      "record": "8-13"
+      "score": "117",
+      "record": "9-13"
     },
     "awayTeam": {
       "id": "30",
       "name": "Charlotte Hornets",
       "abbreviation": "CHA",
-      "score": "91",
-      "record": "5-15"
+      "score": "111",
+      "record": "5-16"
     },
     "venue": "Scotiabank Arena",
     "attendance": 14610,
+    "homeStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 42,
+      "offRebounds": 16,
+      "defRebounds": 26,
+      "assists": 33,
+      "steals": 9,
+      "blocks": 5,
+      "turnovers": 18,
+      "fouls": 27
+    },
+    "awayStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 47,
+      "offRebounds": 24,
+      "defRebounds": 23,
+      "assists": 15,
+      "steals": 10,
+      "blocks": 4,
+      "turnovers": 17,
+      "fouls": 24
+    },
     "highAltitude": false,
     "altitudeAdjustment": 0.0
   },
   {
     "gameId": "401937105",
     "date": "2026-12-08T01:00Z",
-    "status": "STATUS_IN_PROGRESS",
+    "status": "STATUS_FINAL",
     "homeTeam": {
       "id": "4",
       "name": "Chicago Bulls",
       "abbreviation": "CHI",
-      "score": "61",
-      "record": "8-13"
+      "score": "91",
+      "record": "8-14"
     },
     "awayTeam": {
       "id": "17",
       "name": "Brooklyn Nets",
       "abbreviation": "BKN",
-      "score": "94",
-      "record": "6-15"
+      "score": "118",
+      "record": "7-15"
     },
     "venue": "United Center",
     "attendance": 17007,
+    "homeStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 32,
+      "offRebounds": 9,
+      "defRebounds": 23,
+      "assists": 25,
+      "steals": 9,
+      "blocks": 4,
+      "turnovers": 18,
+      "fouls": 23
+    },
+    "awayStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 47,
+      "offRebounds": 11,
+      "defRebounds": 36,
+      "assists": 25,
+      "steals": 11,
+      "blocks": 2,
+      "turnovers": 15,
+      "fouls": 15
+    },
     "highAltitude": false,
     "altitudeAdjustment": 0.0
   },
   {
     "gameId": "401937106",
     "date": "2026-12-08T01:00Z",
-    "status": "STATUS_IN_PROGRESS",
+    "status": "STATUS_FINAL",
     "homeTeam": {
       "id": "3",
       "name": "New Orleans Pelicans",
       "abbreviation": "NO",
-      "score": "59",
-      "record": "7-16"
+      "score": "119",
+      "record": "7-17"
     },
     "awayTeam": {
       "id": "9",
       "name": "Golden State Warriors",
       "abbreviation": "GS",
-      "score": "65",
-      "record": "11-10"
+      "score": "120",
+      "record": "12-10"
     },
     "venue": "Smoothie King Center",
     "attendance": 17163,
+    "homeStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 39,
+      "offRebounds": 5,
+      "defRebounds": 34,
+      "assists": 21,
+      "steals": 10,
+      "blocks": 7,
+      "turnovers": 10,
+      "fouls": 30
+    },
+    "awayStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 63,
+      "offRebounds": 21,
+      "defRebounds": 42,
+      "assists": 26,
+      "steals": 5,
+      "blocks": 5,
+      "turnovers": 14,
+      "fouls": 23
+    },
     "highAltitude": false,
     "altitudeAdjustment": 0.0
   },
