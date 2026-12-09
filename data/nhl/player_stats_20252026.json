@@ -1,909 +1,9 @@
 {
   "season": "20252026",
-  "generatedAt": "2026-12-08T03:29:47.282Z",
-  "totalPlayers": 54,
+  "generatedAt": "2026-12-09T00:39:28.067Z",
+  "totalPlayers": 53,
   "teams": 32,
   "players": [
-    {
-      "playerId": 8484984,
-      "name": "Ivan Demidov",
-      "team": "MTL",
-      "position": "R",
-      "sweaterNumber": 93,
-      "season": {
-        "playerId": 8484984,
-        "gamesPlayed": 5,
-        "goals": 1,
-        "assists": 1,
-        "points": 2,
-        "shots": 12,
-        "shootingPct": 0,
-        "plusMinus": 0,
-        "powerPlayGoals": 0,
-        "powerPlayPoints": 0,
-        "shortHandedGoals": 0,
-        "gameWinningGoals": 0,
-        "avgToi": "0:00",
-        "faceoffWinPct": 0,
-        "shotsPerGame": "2.40",
-        "pointsPerGame": "0.40"
-      },
-      "L5": {
-        "shots": "2.20",
-        "points": "0.40",
-        "toi": "17.3",
-        "games": 5
-      },
-      "L10": {
-        "shots": "2.00",
-        "points": "0.60",
-        "toi": "16.7",
-        "games": 10
-      },
-      "recentGames": [
-        {
-          "gameId": 2025021294,
-          "gameDate": "2026-04-14",
-          "opponent": "PHI",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 1,
-          "toi": "20:06",
-          "plusMinus": -1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021277,
-          "gameDate": "2026-04-12",
-          "opponent": "NYI",
-          "homeRoad": "R",
-          "goals": 1,
-          "assists": 0,
-          "points": 1,
-          "shots": 1,
-          "toi": "11:45",
-          "plusMinus": 0,
-          "powerPlayGoals": 1,
-          "powerPlayPoints": 1
-        },
-        {
-          "gameId": 2025021271,
-          "gameDate": "2026-04-11",
-          "opponent": "CBJ",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 4,
-          "toi": "14:57",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021248,
-          "gameDate": "2026-04-09",
-          "opponent": "TBL",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 1,
-          "toi": "19:14",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021233,
-          "gameDate": "2026-04-07",
-          "opponent": "FLA",
-          "homeRoad": "H",
-          "goals": 1,
-          "assists": 0,
-          "points": 1,
-          "shots": 4,
-          "toi": "20:19",
-          "plusMinus": 0,
-          "powerPlayGoals": 1,
-          "powerPlayPoints": 1
-        },
-        {
-          "gameId": 2025021226,
-          "gameDate": "2026-04-05",
-          "opponent": "NJD",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 1,
-          "toi": "16:32",
-          "plusMinus": -2,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021212,
-          "gameDate": "2026-04-04",
-          "opponent": "NJD",
-          "homeRoad": "R",
-          "goals": 1,
-          "assists": 0,
-          "points": 1,
-          "shots": 4,
-          "toi": "20:40",
-          "plusMinus": -1,
-          "powerPlayGoals": 1,
-          "powerPlayPoints": 1
-        },
-        {
-          "gameId": 2025021195,
-          "gameDate": "2026-04-02",
-          "opponent": "NYR",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 1,
-          "points": 1,
-          "shots": 2,
-          "toi": "12:30",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021180,
-          "gameDate": "2026-03-31",
-          "opponent": "TBL",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 1,
-          "points": 1,
-          "shots": 2,
-          "toi": "15:43",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 1
-        },
-        {
-          "gameId": 2025021169,
-          "gameDate": "2026-03-29",
-          "opponent": "CAR",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 1,
-          "points": 1,
-          "shots": 0,
-          "toi": "15:20",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 1
-        }
-      ],
-      "lastUpdated": "2026-12-08T03:28:19.613Z"
-    },
-    {
-      "playerId": 8478133,
-      "name": "Jake Evans",
-      "team": "MTL",
-      "position": "C",
-      "sweaterNumber": 71,
-      "season": {
-        "playerId": 8478133,
-        "gamesPlayed": 31,
-        "goals": 4,
-        "assists": 7,
-        "points": 11,
-        "shots": 28,
-        "shootingPct": 0,
-        "plusMinus": 5,
-        "powerPlayGoals": 0,
-        "powerPlayPoints": 0,
-        "shortHandedGoals": 0,
-        "gameWinningGoals": 3,
-        "avgToi": "0:00",
-        "faceoffWinPct": 0,
-        "shotsPerGame": "0.90",
-        "pointsPerGame": "0.35"
-      },
-      "L5": {
-        "shots": "1.20",
-        "points": "0.40",
-        "toi": "14.2",
-        "games": 5
-      },
-      "L10": {
-        "shots": "0.70",
-        "points": "0.20",
-        "toi": "15.2",
-        "games": 10
-      },
-      "recentGames": [
-        {
-          "gameId": 2025021294,
-          "gameDate": "2026-04-14",
-          "opponent": "PHI",
-          "homeRoad": "R",
-          "goals": 1,
-          "assists": 0,
-          "points": 1,
-          "shots": 3,
-          "toi": "11:15",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021277,
-          "gameDate": "2026-04-12",
-          "opponent": "NYI",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 2,
-          "toi": "17:03",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021271,
-          "gameDate": "2026-04-11",
-          "opponent": "CBJ",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 1,
-          "points": 1,
-          "shots": 0,
-          "toi": "14:46",
-          "plusMinus": -1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021248,
-          "gameDate": "2026-04-09",
-          "opponent": "TBL",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 1,
-          "toi": "12:29",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021233,
-          "gameDate": "2026-04-07",
-          "opponent": "FLA",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 0,
-          "toi": "15:37",
-          "plusMinus": -1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021226,
-          "gameDate": "2026-04-05",
-          "opponent": "NJD",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 0,
-          "toi": "13:59",
-          "plusMinus": -1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021212,
-          "gameDate": "2026-04-04",
-          "opponent": "NJD",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 1,
-          "toi": "14:43",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021195,
-          "gameDate": "2026-04-02",
-          "opponent": "NYR",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 0,
-          "toi": "19:11",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021180,
-          "gameDate": "2026-03-31",
-          "opponent": "TBL",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 0,
-          "toi": "14:43",
-          "plusMinus": -1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021169,
-          "gameDate": "2026-03-29",
-          "opponent": "CAR",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 0,
-          "toi": "17:55",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        }
-      ],
-      "lastUpdated": "2026-12-08T03:28:19.801Z"
-    },
-    {
-      "playerId": 8482775,
-      "name": "Oliver Kapanen",
-      "team": "MTL",
-      "position": "C",
-      "sweaterNumber": 91,
-      "season": {
-        "playerId": 8482775,
-        "gamesPlayed": 24,
-        "goals": 4,
-        "assists": 2,
-        "points": 6,
-        "shots": 27,
-        "shootingPct": 0,
-        "plusMinus": 6,
-        "powerPlayGoals": 0,
-        "powerPlayPoints": 0,
-        "shortHandedGoals": 0,
-        "gameWinningGoals": 0,
-        "avgToi": "0:00",
-        "faceoffWinPct": 0,
-        "shotsPerGame": "1.13",
-        "pointsPerGame": "0.25"
-      },
-      "L5": {
-        "shots": "0.60",
-        "points": "0.00",
-        "toi": "12.0",
-        "games": 5
-      },
-      "L10": {
-        "shots": "1.00",
-        "points": "0.00",
-        "toi": "13.0",
-        "games": 10
-      },
-      "recentGames": [
-        {
-          "gameId": 2025021294,
-          "gameDate": "2026-04-14",
-          "opponent": "PHI",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 1,
-          "toi": "12:16",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021277,
-          "gameDate": "2026-04-12",
-          "opponent": "NYI",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 0,
-          "toi": "10:31",
-          "plusMinus": -1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021271,
-          "gameDate": "2026-04-11",
-          "opponent": "CBJ",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 0,
-          "toi": "12:34",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021248,
-          "gameDate": "2026-04-09",
-          "opponent": "TBL",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 1,
-          "toi": "13:03",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021233,
-          "gameDate": "2026-04-07",
-          "opponent": "FLA",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 1,
-          "toi": "11:26",
-          "plusMinus": 1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021226,
-          "gameDate": "2026-04-05",
-          "opponent": "NJD",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 2,
-          "toi": "13:22",
-          "plusMinus": -1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021212,
-          "gameDate": "2026-04-04",
-          "opponent": "NJD",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 3,
-          "toi": "14:33",
-          "plusMinus": -2,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021195,
-          "gameDate": "2026-04-02",
-          "opponent": "NYR",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 0,
-          "toi": "11:54",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021180,
-          "gameDate": "2026-03-31",
-          "opponent": "TBL",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 1,
-          "toi": "14:30",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021169,
-          "gameDate": "2026-03-29",
-          "opponent": "CAR",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 1,
-          "toi": "15:41",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        }
-      ],
-      "lastUpdated": "2026-12-08T03:28:19.988Z"
-    },
-    {
-      "playerId": 8475184,
-      "name": "Chris Kreider",
-      "team": "MTL",
-      "position": "L",
-      "sweaterNumber": 22,
-      "season": {
-        "playerId": 8475184,
-        "gamesPlayed": 19,
-        "goals": 3,
-        "assists": 6,
-        "points": 9,
-        "shots": 22,
-        "shootingPct": 0,
-        "plusMinus": 4,
-        "powerPlayGoals": 0,
-        "powerPlayPoints": 0,
-        "shortHandedGoals": 0,
-        "gameWinningGoals": 1,
-        "avgToi": "0:00",
-        "faceoffWinPct": 0,
-        "shotsPerGame": "1.16",
-        "pointsPerGame": "0.47"
-      },
-      "L5": {
-        "shots": "1.80",
-        "points": "0.60",
-        "toi": "16.0",
-        "games": 5
-      },
-      "L10": {
-        "shots": "1.90",
-        "points": "0.40",
-        "toi": "17.2",
-        "games": 10
-      },
-      "recentGames": [
-        {
-          "gameId": 2025021307,
-          "gameDate": "2026-04-16",
-          "opponent": "NSH",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 1,
-          "toi": "16:42",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021280,
-          "gameDate": "2026-04-12",
-          "opponent": "VAN",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 2,
-          "points": 2,
-          "shots": 1,
-          "toi": "15:33",
-          "plusMinus": 2,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021258,
-          "gameDate": "2026-04-09",
-          "opponent": "SJS",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 1,
-          "points": 1,
-          "shots": 3,
-          "toi": "14:49",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021243,
-          "gameDate": "2026-04-07",
-          "opponent": "NSH",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 2,
-          "toi": "13:31",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021219,
-          "gameDate": "2026-04-04",
-          "opponent": "CGY",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 2,
-          "toi": "19:35",
-          "plusMinus": -2,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021206,
-          "gameDate": "2026-04-03",
-          "opponent": "STL",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 0,
-          "toi": "15:47",
-          "plusMinus": -1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021190,
-          "gameDate": "2026-04-01",
-          "opponent": "SJS",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 4,
-          "toi": "18:22",
-          "plusMinus": 1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021176,
-          "gameDate": "2026-03-30",
-          "opponent": "TOR",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 1,
-          "points": 1,
-          "shots": 3,
-          "toi": "22:01",
-          "plusMinus": 1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 1
-        },
-        {
-          "gameId": 2025021154,
-          "gameDate": "2026-03-28",
-          "opponent": "EDM",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 2,
-          "toi": "17:49",
-          "plusMinus": -3,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021147,
-          "gameDate": "2026-03-26",
-          "opponent": "CGY",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 1,
-          "toi": "18:19",
-          "plusMinus": -1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        }
-      ],
-      "lastUpdated": "2026-12-08T03:28:20.158Z"
-    },
-    {
-      "playerId": 8477946,
-      "name": "Dylan Larkin",
-      "team": "MTL",
-      "position": "C",
-      "sweaterNumber": 89,
-      "season": {
-        "playerId": 8477946,
-        "gamesPlayed": 17,
-        "goals": 2,
-        "assists": 6,
-        "points": 8,
-        "shots": 53,
-        "shootingPct": 0,
-        "plusMinus": -1,
-        "powerPlayGoals": 0,
-        "powerPlayPoints": 3,
-        "shortHandedGoals": 0,
-        "gameWinningGoals": 0,
-        "avgToi": "0:00",
-        "faceoffWinPct": 0,
-        "shotsPerGame": "3.12",
-        "pointsPerGame": "0.47"
-      },
-      "L5": {
-        "shots": "3.00",
-        "points": "1.80",
-        "toi": "19.7",
-        "games": 5
-      },
-      "L10": {
-        "shots": "3.30",
-        "points": "1.10",
-        "toi": "19.5",
-        "games": 10
-      },
-      "recentGames": [
-        {
-          "gameId": 2025021282,
-          "gameDate": "2026-04-13",
-          "opponent": "TBL",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 1,
-          "toi": "17:33",
-          "plusMinus": -2,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021265,
-          "gameDate": "2026-04-11",
-          "opponent": "NJD",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 2,
-          "points": 2,
-          "shots": 4,
-          "toi": "20:08",
-          "plusMinus": -1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021250,
-          "gameDate": "2026-04-09",
-          "opponent": "PHI",
-          "homeRoad": "H",
-          "goals": 3,
-          "assists": 1,
-          "points": 4,
-          "shots": 4,
-          "toi": "19:34",
-          "plusMinus": 2,
-          "powerPlayGoals": 1,
-          "powerPlayPoints": 2
-        },
-        {
-          "gameId": 2025021235,
-          "gameDate": "2026-04-07",
-          "opponent": "CBJ",
-          "homeRoad": "H",
-          "goals": 1,
-          "assists": 1,
-          "points": 2,
-          "shots": 5,
-          "toi": "23:20",
-          "plusMinus": 1,
-          "powerPlayGoals": 1,
-          "powerPlayPoints": 1
-        },
-        {
-          "gameId": 2025021222,
-          "gameDate": "2026-04-05",
-          "opponent": "MIN",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 1,
-          "points": 1,
-          "shots": 1,
-          "toi": "17:55",
-          "plusMinus": -1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021207,
-          "gameDate": "2026-04-04",
-          "opponent": "NYR",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 8,
-          "toi": "20:45",
-          "plusMinus": -1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021196,
-          "gameDate": "2026-04-02",
-          "opponent": "PHI",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 4,
-          "toi": "19:40",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021183,
-          "gameDate": "2026-03-31",
-          "opponent": "PIT",
-          "homeRoad": "R",
-          "goals": 1,
-          "assists": 0,
-          "points": 1,
-          "shots": 2,
-          "toi": "14:10",
-          "plusMinus": -1,
-          "powerPlayGoals": 1,
-          "powerPlayPoints": 1
-        },
-        {
-          "gameId": 2025021163,
-          "gameDate": "2026-03-28",
-          "opponent": "PHI",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 3,
-          "toi": "18:42",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021150,
-          "gameDate": "2026-03-27",
-          "opponent": "BUF",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 1,
-          "points": 1,
-          "shots": 1,
-          "toi": "23:14",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 1
-        }
-      ],
-      "lastUpdated": "2026-12-08T03:28:20.328Z"
-    },
     {
       "playerId": 8481618,
       "name": "Alex Newhook",
@@ -1082,7 +182,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:21.500Z"
+      "lastUpdated": "2026-12-09T00:38:01.108Z"
     },
     {
       "playerId": 8483515,
@@ -1262,7 +362,7 @@
           "powerPlayPoints": 1
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:21.676Z"
+      "lastUpdated": "2026-12-09T00:38:01.319Z"
     },
     {
       "playerId": 8480018,
@@ -1442,7 +542,7 @@
           "powerPlayPoints": 1
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:21.866Z"
+      "lastUpdated": "2026-12-09T00:38:01.523Z"
     },
     {
       "playerId": 8480074,
@@ -1622,7 +722,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:22.041Z"
+      "lastUpdated": "2026-12-09T00:38:01.738Z"
     },
     {
       "playerId": 8484403,
@@ -1732,7 +832,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:22.208Z"
+      "lastUpdated": "2026-12-09T00:38:01.921Z"
     },
     {
       "playerId": 8478851,
@@ -1912,7 +1012,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:23.388Z"
+      "lastUpdated": "2026-12-09T00:38:03.165Z"
     },
     {
       "playerId": 8480865,
@@ -2092,7 +1192,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:23.567Z"
+      "lastUpdated": "2026-12-09T00:38:03.351Z"
     },
     {
       "playerId": 8483686,
@@ -2272,7 +1372,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:23.811Z"
+      "lastUpdated": "2026-12-09T00:38:03.562Z"
     },
     {
       "playerId": 8482087,
@@ -2452,7 +1552,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:24.001Z"
+      "lastUpdated": "2026-12-09T00:38:03.736Z"
     },
     {
       "playerId": 8483457,
@@ -2632,7 +1732,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:24.171Z"
+      "lastUpdated": "2026-12-09T00:38:03.992Z"
     },
     {
       "playerId": 8476875,
@@ -2812,7 +1912,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:25.336Z"
+      "lastUpdated": "2026-12-09T00:38:05.178Z"
     },
     {
       "playerId": 8484220,
@@ -2880,7 +1980,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:25.511Z"
+      "lastUpdated": "2026-12-09T00:38:05.360Z"
     },
     {
       "playerId": 8482964,
@@ -3060,7 +2160,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:25.696Z"
+      "lastUpdated": "2026-12-09T00:38:05.554Z"
     },
     {
       "playerId": 8482145,
@@ -3240,7 +2340,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:25.861Z"
+      "lastUpdated": "2026-12-09T00:38:05.783Z"
     },
     {
       "playerId": 8479525,
@@ -3420,7 +2520,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:26.041Z"
+      "lastUpdated": "2026-12-09T00:38:05.951Z"
     },
     {
       "playerId": 8480835,
@@ -3600,7 +2700,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:26.235Z"
+      "lastUpdated": "2026-12-09T00:38:06.129Z"
     },
     {
       "playerId": 8481726,
@@ -3780,7 +2880,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:26.411Z"
+      "lastUpdated": "2026-12-09T00:38:06.310Z"
     },
     {
       "playerId": 8476887,
@@ -3960,7 +3060,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:26.575Z"
+      "lastUpdated": "2026-12-09T00:38:06.487Z"
     },
     {
       "playerId": 8481535,
@@ -4140,7 +3240,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:27.739Z"
+      "lastUpdated": "2026-12-09T00:38:07.734Z"
     },
     {
       "playerId": 8477021,
@@ -4320,7 +3420,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:27.911Z"
+      "lastUpdated": "2026-12-09T00:38:07.966Z"
     },
     {
       "playerId": 8476539,
@@ -4500,7 +3600,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:28.089Z"
+      "lastUpdated": "2026-12-09T00:38:08.312Z"
     },
     {
       "playerId": 8475799,
@@ -4680,7 +3780,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:28.280Z"
+      "lastUpdated": "2026-12-09T00:38:08.500Z"
     },
     {
       "playerId": 8475158,
@@ -4860,7 +3960,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:28:28.467Z"
+      "lastUpdated": "2026-12-09T00:38:08.697Z"
     },
     {
       "playerId": 8486189,
@@ -4899,946 +3999,187 @@
         "games": 0
       },
       "recentGames": [],
-      "lastUpdated": "2026-12-08T03:28:29.636Z"
+      "lastUpdated": "2026-12-09T00:38:09.975Z"
     },
     {
-      "playerId": 8484240,
-      "name": "Tom Willander",
-      "team": "VAN",
-      "position": "D",
-      "sweaterNumber": 5,
+      "playerId": 8483513,
+      "name": "Reid Schaefer",
+      "team": "NSH",
+      "position": "L",
+      "sweaterNumber": 49,
       "season": {
-        "playerId": 8484240,
-        "gamesPlayed": 28,
-        "goals": 0,
-        "assists": 4,
+        "playerId": 8483513,
+        "gamesPlayed": 22,
+        "goals": 2,
+        "assists": 2,
         "points": 4,
-        "shots": 25,
+        "shots": 22,
         "shootingPct": 0,
-        "plusMinus": -8,
+        "plusMinus": 1,
         "powerPlayGoals": 0,
         "powerPlayPoints": 0,
         "shortHandedGoals": 0,
         "gameWinningGoals": 0,
         "avgToi": "0:00",
         "faceoffWinPct": 0,
-        "shotsPerGame": "0.89",
-        "pointsPerGame": "0.14"
+        "shotsPerGame": "1.00",
+        "pointsPerGame": "0.18"
       },
       "L5": {
-        "shots": "1.00",
-        "points": "0.20",
-        "toi": "19.7",
+        "shots": "0.60",
+        "points": "0.00",
+        "toi": "8.2",
         "games": 5
       },
       "L10": {
-        "shots": "0.90",
-        "points": "0.30",
-        "toi": "20.3",
+        "shots": "0.70",
+        "points": "0.00",
+        "toi": "8.5",
         "games": 10
       },
       "recentGames": [
         {
-          "gameId": 2025021311,
+          "gameId": 2025021307,
           "gameDate": "2026-04-16",
-          "opponent": "EDM",
+          "opponent": "ANA",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "toi": "8:19",
+          "plusMinus": -1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021287,
+          "gameDate": "2026-04-13",
+          "opponent": "SJS",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "toi": "6:36",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021267,
+          "gameDate": "2026-04-11",
+          "opponent": "MIN",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "toi": "9:47",
+          "plusMinus": -1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021257,
+          "gameDate": "2026-04-09",
+          "opponent": "UTA",
           "homeRoad": "R",
           "goals": 0,
           "assists": 0,
           "points": 0,
           "shots": 0,
-          "toi": "17:29",
-          "plusMinus": -3,
+          "toi": "8:23",
+          "plusMinus": -1,
           "powerPlayGoals": 0,
           "powerPlayPoints": 0
         },
         {
-          "gameId": 2025021300,
-          "gameDate": "2026-04-14",
-          "opponent": "LAK",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 1,
-          "points": 1,
-          "shots": 3,
-          "toi": "21:20",
-          "plusMinus": -2,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021280,
-          "gameDate": "2026-04-12",
+          "gameId": 2025021243,
+          "gameDate": "2026-04-07",
           "opponent": "ANA",
           "homeRoad": "R",
           "goals": 0,
           "assists": 0,
           "points": 0,
-          "shots": 1,
-          "toi": "22:03",
+          "shots": 0,
+          "toi": "8:09",
           "plusMinus": 0,
           "powerPlayGoals": 0,
           "powerPlayPoints": 0
         },
         {
-          "gameId": 2025021275,
-          "gameDate": "2026-04-11",
-          "opponent": "SJS",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 1,
-          "toi": "18:45",
-          "plusMinus": -1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021260,
-          "gameDate": "2026-04-09",
+          "gameId": 2025021232,
+          "gameDate": "2026-04-06",
           "opponent": "LAK",
           "homeRoad": "R",
           "goals": 0,
           "assists": 0,
           "points": 0,
-          "shots": 0,
-          "toi": "18:48",
-          "plusMinus": -2,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021242,
-          "gameDate": "2026-04-07",
-          "opponent": "VGK",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 0,
-          "toi": "21:09",
-          "plusMinus": 1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021216,
-          "gameDate": "2026-04-04",
-          "opponent": "UTA",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 1,
-          "toi": "19:14",
-          "plusMinus": -2,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021199,
-          "gameDate": "2026-04-02",
-          "opponent": "MIN",
-          "homeRoad": "R",
-          "goals": 1,
-          "assists": 0,
-          "points": 1,
           "shots": 2,
-          "toi": "22:48",
+          "toi": "9:54",
           "plusMinus": 0,
           "powerPlayGoals": 0,
           "powerPlayPoints": 0
         },
         {
-          "gameId": 2025021188,
-          "gameDate": "2026-04-01",
-          "opponent": "COL",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 1,
-          "points": 1,
-          "shots": 0,
-          "toi": "18:57",
-          "plusMinus": 2,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021175,
-          "gameDate": "2026-03-30",
-          "opponent": "VGK",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 1,
-          "toi": "22:05",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        }
-      ],
-      "lastUpdated": "2026-12-08T03:29:30.651Z"
-    },
-    {
-      "playerId": 8477964,
-      "name": "Ivan Barbashev",
-      "team": "VGK",
-      "position": "L",
-      "sweaterNumber": 49,
-      "season": {
-        "playerId": 8477964,
-        "gamesPlayed": 31,
-        "goals": 5,
-        "assists": 14,
-        "points": 19,
-        "shots": 39,
-        "shootingPct": 0,
-        "plusMinus": 9,
-        "powerPlayGoals": 0,
-        "powerPlayPoints": 3,
-        "shortHandedGoals": 0,
-        "gameWinningGoals": 1,
-        "avgToi": "0:00",
-        "faceoffWinPct": 0,
-        "shotsPerGame": "1.26",
-        "pointsPerGame": "0.61"
-      },
-      "L5": {
-        "shots": "1.60",
-        "points": "0.60",
-        "toi": "16.6",
-        "games": 5
-      },
-      "L10": {
-        "shots": "1.60",
-        "points": "1.10",
-        "toi": "16.4",
-        "games": 10
-      },
-      "recentGames": [
-        {
-          "gameId": 2025021306,
-          "gameDate": "2026-04-15",
-          "opponent": "SEA",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 0,
-          "toi": "18:12",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021290,
-          "gameDate": "2026-04-13",
-          "opponent": "WPG",
-          "homeRoad": "H",
-          "goals": 1,
-          "assists": 1,
-          "points": 2,
-          "shots": 1,
-          "toi": "14:27",
-          "plusMinus": 3,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021274,
-          "gameDate": "2026-04-11",
-          "opponent": "COL",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 1,
-          "points": 1,
-          "shots": 0,
-          "toi": "16:32",
-          "plusMinus": 1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021259,
-          "gameDate": "2026-04-09",
-          "opponent": "SEA",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 6,
-          "toi": "18:26",
-          "plusMinus": 1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021242,
-          "gameDate": "2026-04-07",
-          "opponent": "VAN",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 1,
-          "toi": "15:28",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021218,
+          "gameId": 2025021220,
           "gameDate": "2026-04-04",
-          "opponent": "EDM",
+          "opponent": "SJS",
           "homeRoad": "R",
           "goals": 0,
-          "assists": 2,
-          "points": 2,
+          "assists": 0,
+          "points": 0,
           "shots": 0,
-          "toi": "15:21",
+          "toi": "7:25",
           "plusMinus": 0,
           "powerPlayGoals": 0,
-          "powerPlayPoints": 1
+          "powerPlayPoints": 0
         },
         {
-          "gameId": 2025021201,
+          "gameId": 2025021204,
           "gameDate": "2026-04-02",
-          "opponent": "CGY",
-          "homeRoad": "H",
-          "goals": 1,
-          "assists": 2,
-          "points": 3,
-          "shots": 1,
-          "toi": "14:47",
-          "plusMinus": 4,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021175,
-          "gameDate": "2026-03-30",
-          "opponent": "VAN",
-          "homeRoad": "H",
+          "opponent": "LAK",
+          "homeRoad": "R",
           "goals": 0,
-          "assists": 1,
-          "points": 1,
-          "shots": 2,
-          "toi": "17:41",
-          "plusMinus": 1,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "toi": "8:05",
+          "plusMinus": 0,
           "powerPlayGoals": 0,
           "powerPlayPoints": 0
         },
         {
-          "gameId": 2025021166,
+          "gameId": 2025021168,
+          "gameDate": "2026-03-29",
+          "opponent": "TBL",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "toi": "6:26",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021161,
           "gameDate": "2026-03-28",
-          "opponent": "WSH",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 2,
-          "toi": "15:48",
-          "plusMinus": 1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021148,
-          "gameDate": "2026-03-26",
-          "opponent": "EDM",
-          "homeRoad": "H",
-          "goals": 1,
-          "assists": 1,
-          "points": 2,
-          "shots": 3,
-          "toi": "17:16",
-          "plusMinus": 2,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        }
-      ],
-      "lastUpdated": "2026-12-08T03:29:30.842Z"
-    },
-    {
-      "playerId": 8483890,
-      "name": "Braeden Bowman",
-      "team": "VGK",
-      "position": "R",
-      "sweaterNumber": 42,
-      "season": {
-        "playerId": 8483890,
-        "gamesPlayed": 31,
-        "goals": 5,
-        "assists": 4,
-        "points": 9,
-        "shots": 31,
-        "shootingPct": 0,
-        "plusMinus": -8,
-        "powerPlayGoals": 2,
-        "powerPlayPoints": 2,
-        "shortHandedGoals": 0,
-        "gameWinningGoals": 1,
-        "avgToi": "0:00",
-        "faceoffWinPct": 0,
-        "shotsPerGame": "1.00",
-        "pointsPerGame": "0.29"
-      },
-      "L5": {
-        "shots": "1.40",
-        "points": "0.40",
-        "toi": "12.2",
-        "games": 5
-      },
-      "L10": {
-        "shots": "1.70",
-        "points": "0.30",
-        "toi": "15.0",
-        "games": 10
-      },
-      "recentGames": [
-        {
-          "gameId": 2025021100,
-          "gameDate": "2026-03-21",
-          "opponent": "NSH",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 1,
-          "toi": "10:14",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021091,
-          "gameDate": "2026-03-19",
-          "opponent": "UTA",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 3,
-          "toi": "10:58",
-          "plusMinus": -1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021075,
-          "gameDate": "2026-03-17",
-          "opponent": "BUF",
+          "opponent": "MTL",
           "homeRoad": "H",
           "goals": 0,
           "assists": 0,
           "points": 0,
           "shots": 1,
-          "toi": "14:04",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021056,
-          "gameDate": "2026-03-14",
-          "opponent": "CHI",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 0,
-          "toi": "14:17",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021039,
-          "gameDate": "2026-03-12",
-          "opponent": "PIT",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 2,
-          "points": 2,
-          "shots": 2,
-          "toi": "11:32",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021020,
-          "gameDate": "2026-03-10",
-          "opponent": "DAL",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 2,
-          "toi": "17:10",
-          "plusMinus": -1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021007,
-          "gameDate": "2026-03-08",
-          "opponent": "EDM",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 3,
-          "toi": "15:27",
-          "plusMinus": -1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025020988,
-          "gameDate": "2026-03-06",
-          "opponent": "MIN",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 1,
-          "points": 1,
-          "shots": 2,
-          "toi": "19:50",
-          "plusMinus": -1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 1
-        },
-        {
-          "gameId": 2025020970,
-          "gameDate": "2026-03-04",
-          "opponent": "DET",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 2,
-          "toi": "17:53",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025020960,
-          "gameDate": "2026-03-03",
-          "opponent": "BUF",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 1,
-          "toi": "18:15",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        }
-      ],
-      "lastUpdated": "2026-12-08T03:29:31.091Z"
-    },
-    {
-      "playerId": 8484803,
-      "name": "Trevor Connelly",
-      "team": "VGK",
-      "position": "L",
-      "sweaterNumber": 24,
-      "season": {
-        "playerId": 8484803,
-        "gamesPlayed": 31,
-        "goals": 10,
-        "assists": 12,
-        "points": 22,
-        "shots": 70,
-        "shootingPct": 0,
-        "plusMinus": 3,
-        "powerPlayGoals": 2,
-        "powerPlayPoints": 4,
-        "shortHandedGoals": 0,
-        "gameWinningGoals": 1,
-        "avgToi": "0:00",
-        "faceoffWinPct": 0,
-        "shotsPerGame": "2.26",
-        "pointsPerGame": "0.71"
-      },
-      "L5": {
-        "shots": 0,
-        "points": 0,
-        "toi": 0,
-        "games": 0
-      },
-      "L10": {
-        "shots": 0,
-        "points": 0,
-        "toi": 0,
-        "games": 0
-      },
-      "recentGames": [],
-      "lastUpdated": "2026-12-08T03:29:31.311Z"
-    },
-    {
-      "playerId": 8475343,
-      "name": "Nic Dowd",
-      "team": "VGK",
-      "position": "C",
-      "sweaterNumber": 26,
-      "season": {
-        "playerId": 8475343,
-        "gamesPlayed": 30,
-        "goals": 1,
-        "assists": 4,
-        "points": 5,
-        "shots": 14,
-        "shootingPct": 0,
-        "plusMinus": -6,
-        "powerPlayGoals": 0,
-        "powerPlayPoints": 0,
-        "shortHandedGoals": 0,
-        "gameWinningGoals": 0,
-        "avgToi": "0:00",
-        "faceoffWinPct": 0,
-        "shotsPerGame": "0.47",
-        "pointsPerGame": "0.17"
-      },
-      "L5": {
-        "shots": "1.00",
-        "points": "0.40",
-        "toi": "12.3",
-        "games": 5
-      },
-      "L10": {
-        "shots": "1.00",
-        "points": "0.40",
-        "toi": "11.7",
-        "games": 10
-      },
-      "recentGames": [
-        {
-          "gameId": 2025021306,
-          "gameDate": "2026-04-15",
-          "opponent": "SEA",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 1,
-          "points": 1,
-          "shots": 0,
-          "toi": "12:01",
-          "plusMinus": 1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021290,
-          "gameDate": "2026-04-13",
-          "opponent": "WPG",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 1,
-          "toi": "12:17",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021274,
-          "gameDate": "2026-04-11",
-          "opponent": "COL",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 2,
           "toi": "12:09",
           "plusMinus": -1,
           "powerPlayGoals": 0,
           "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021259,
-          "gameDate": "2026-04-09",
-          "opponent": "SEA",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 0,
-          "toi": "12:05",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021242,
-          "gameDate": "2026-04-07",
-          "opponent": "VAN",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 1,
-          "points": 1,
-          "shots": 2,
-          "toi": "12:55",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021218,
-          "gameDate": "2026-04-04",
-          "opponent": "EDM",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 2,
-          "toi": "12:58",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021201,
-          "gameDate": "2026-04-02",
-          "opponent": "CGY",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 0,
-          "toi": "13:53",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021175,
-          "gameDate": "2026-03-30",
-          "opponent": "VAN",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 1,
-          "points": 1,
-          "shots": 0,
-          "toi": "8:29",
-          "plusMinus": 1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021166,
-          "gameDate": "2026-03-28",
-          "opponent": "WSH",
-          "homeRoad": "H",
-          "goals": 1,
-          "assists": 0,
-          "points": 1,
-          "shots": 2,
-          "toi": "11:56",
-          "plusMinus": 1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021148,
-          "gameDate": "2026-03-26",
-          "opponent": "EDM",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 1,
-          "toi": "8:14",
-          "plusMinus": 1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:29:31.509Z"
-    },
-    {
-      "playerId": 8478403,
-      "name": "Jack Eichel",
-      "team": "VGK",
-      "position": "C",
-      "sweaterNumber": 9,
-      "season": {
-        "playerId": 8478403,
-        "gamesPlayed": 31,
-        "goals": 13,
-        "assists": 26,
-        "points": 39,
-        "shots": 88,
-        "shootingPct": 0,
-        "plusMinus": -3,
-        "powerPlayGoals": 3,
-        "powerPlayPoints": 18,
-        "shortHandedGoals": 0,
-        "gameWinningGoals": 3,
-        "avgToi": "0:00",
-        "faceoffWinPct": 0,
-        "shotsPerGame": "2.84",
-        "pointsPerGame": "1.26"
-      },
-      "L5": {
-        "shots": "3.60",
-        "points": "1.60",
-        "toi": "19.5",
-        "games": 5
-      },
-      "L10": {
-        "shots": "3.20",
-        "points": "1.60",
-        "toi": "20.8",
-        "games": 10
-      },
-      "recentGames": [
-        {
-          "gameId": 2025021306,
-          "gameDate": "2026-04-15",
-          "opponent": "SEA",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 2,
-          "points": 2,
-          "shots": 4,
-          "toi": "19:45",
-          "plusMinus": 3,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021290,
-          "gameDate": "2026-04-13",
-          "opponent": "WPG",
-          "homeRoad": "H",
-          "goals": 1,
-          "assists": 3,
-          "points": 4,
-          "shots": 4,
-          "toi": "17:34",
-          "plusMinus": 3,
-          "powerPlayGoals": 1,
-          "powerPlayPoints": 2
-        },
-        {
-          "gameId": 2025021274,
-          "gameDate": "2026-04-11",
-          "opponent": "COL",
-          "homeRoad": "R",
-          "goals": 1,
-          "assists": 0,
-          "points": 1,
-          "shots": 4,
-          "toi": "20:44",
-          "plusMinus": 1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021259,
-          "gameDate": "2026-04-09",
-          "opponent": "SEA",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 1,
-          "points": 1,
-          "shots": 3,
-          "toi": "21:19",
-          "plusMinus": 1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 1
-        },
-        {
-          "gameId": 2025021242,
-          "gameDate": "2026-04-07",
-          "opponent": "VAN",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 3,
-          "toi": "17:58",
-          "plusMinus": 0,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021218,
-          "gameDate": "2026-04-04",
-          "opponent": "EDM",
-          "homeRoad": "R",
-          "goals": 0,
-          "assists": 3,
-          "points": 3,
-          "shots": 2,
-          "toi": "18:08",
-          "plusMinus": 3,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021201,
-          "gameDate": "2026-04-02",
-          "opponent": "CGY",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 1,
-          "points": 1,
-          "shots": 3,
-          "toi": "20:35",
-          "plusMinus": -1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021175,
-          "gameDate": "2026-03-30",
-          "opponent": "VAN",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "shots": 3,
-          "toi": "22:35",
-          "plusMinus": 1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        },
-        {
-          "gameId": 2025021166,
-          "gameDate": "2026-03-28",
-          "opponent": "WSH",
-          "homeRoad": "H",
-          "goals": 1,
-          "assists": 2,
-          "points": 3,
-          "shots": 2,
-          "toi": "23:23",
-          "plusMinus": 2,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 1
-        },
-        {
-          "gameId": 2025021148,
-          "gameDate": "2026-03-26",
-          "opponent": "EDM",
-          "homeRoad": "H",
-          "goals": 0,
-          "assists": 1,
-          "points": 1,
-          "shots": 4,
-          "toi": "26:24",
-          "plusMinus": 1,
-          "powerPlayGoals": 0,
-          "powerPlayPoints": 0
-        }
-      ],
-      "lastUpdated": "2026-12-08T03:29:31.671Z"
+      "lastUpdated": "2026-12-09T00:38:10.151Z"
     },
     {
       "playerId": 8483553,
@@ -6018,7 +4359,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:29:32.889Z"
+      "lastUpdated": "2026-12-09T00:39:12.117Z"
     },
     {
       "playerId": 8476881,
@@ -6198,7 +4539,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:29:33.104Z"
+      "lastUpdated": "2026-12-09T00:39:12.271Z"
     },
     {
       "playerId": 8479353,
@@ -6378,7 +4719,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:29:33.309Z"
+      "lastUpdated": "2026-12-09T00:39:12.451Z"
     },
     {
       "playerId": 8476448,
@@ -6558,7 +4899,7 @@
           "powerPlayPoints": 1
         }
       ],
-      "lastUpdated": "2026-12-08T03:29:33.503Z"
+      "lastUpdated": "2026-12-09T00:39:12.601Z"
     },
     {
       "playerId": 8481534,
@@ -6612,7 +4953,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:29:33.700Z"
+      "lastUpdated": "2026-12-09T00:39:12.800Z"
     },
     {
       "playerId": 8478483,
@@ -6792,7 +5133,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:29:34.962Z"
+      "lastUpdated": "2026-12-09T00:39:13.952Z"
     },
     {
       "playerId": 8478109,
@@ -6972,7 +5313,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:29:35.132Z"
+      "lastUpdated": "2026-12-09T00:39:14.106Z"
     },
     {
       "playerId": 8475913,
@@ -7152,7 +5493,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:29:35.362Z"
+      "lastUpdated": "2026-12-09T00:39:14.398Z"
     },
     {
       "playerId": 8478397,
@@ -7332,7 +5673,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:29:35.544Z"
+      "lastUpdated": "2026-12-09T00:39:14.558Z"
     },
     {
       "playerId": 8479639,
@@ -7414,7 +5755,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:29:35.715Z"
+      "lastUpdated": "2026-12-09T00:39:14.741Z"
     },
     {
       "playerId": 8478396,
@@ -7594,7 +5935,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:29:36.945Z"
+      "lastUpdated": "2026-12-09T00:39:15.896Z"
     },
     {
       "playerId": 8478468,
@@ -7774,7 +6115,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:29:37.168Z"
+      "lastUpdated": "2026-12-09T00:39:16.054Z"
     },
     {
       "playerId": 8475188,
@@ -7954,7 +6295,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:29:37.434Z"
+      "lastUpdated": "2026-12-09T00:39:16.228Z"
     },
     {
       "playerId": 8477447,
@@ -8134,7 +6475,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:29:37.617Z"
+      "lastUpdated": "2026-12-09T00:39:16.390Z"
     },
     {
       "playerId": 8478450,
@@ -8314,7 +6655,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:29:37.832Z"
+      "lastUpdated": "2026-12-09T00:39:16.556Z"
     },
     {
       "playerId": 8478463,
@@ -8324,11 +6665,11 @@
       "sweaterNumber": 72,
       "season": {
         "playerId": 8478463,
-        "gamesPlayed": 26,
+        "gamesPlayed": 27,
         "goals": 3,
         "assists": 5,
         "points": 8,
-        "shots": 27,
+        "shots": 28,
         "shootingPct": 0,
         "plusMinus": -1,
         "powerPlayGoals": 0,
@@ -8338,7 +6679,7 @@
         "avgToi": "0:00",
         "faceoffWinPct": 0,
         "shotsPerGame": "1.04",
-        "pointsPerGame": "0.31"
+        "pointsPerGame": "0.30"
       },
       "L5": {
         "shots": "1.00",
@@ -8494,7 +6835,7 @@
           "powerPlayPoints": 1
         }
       ],
-      "lastUpdated": "2026-12-08T03:29:38.246Z"
+      "lastUpdated": "2026-12-09T00:39:16.868Z"
     },
     {
       "playerId": 8479400,
@@ -8504,21 +6845,21 @@
       "sweaterNumber": 80,
       "season": {
         "playerId": 8479400,
-        "gamesPlayed": 22,
+        "gamesPlayed": 23,
         "goals": 8,
         "assists": 8,
         "points": 16,
         "shots": 39,
         "shootingPct": 0,
-        "plusMinus": 4,
+        "plusMinus": 3,
         "powerPlayGoals": 2,
         "powerPlayPoints": 3,
         "shortHandedGoals": 0,
         "gameWinningGoals": 2,
         "avgToi": "0:00",
         "faceoffWinPct": 0,
-        "shotsPerGame": "1.77",
-        "pointsPerGame": "0.73"
+        "shotsPerGame": "1.70",
+        "pointsPerGame": "0.70"
       },
       "L5": {
         "shots": "1.00",
@@ -8674,7 +7015,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:29:38.432Z"
+      "lastUpdated": "2026-12-09T00:39:17.214Z"
     },
     {
       "playerId": 8483573,
@@ -8684,21 +7025,21 @@
       "sweaterNumber": 53,
       "season": {
         "playerId": 8483573,
-        "gamesPlayed": 3,
+        "gamesPlayed": 4,
         "goals": 1,
         "assists": 0,
         "points": 1,
-        "shots": 5,
+        "shots": 6,
         "shootingPct": 0,
-        "plusMinus": 2,
+        "plusMinus": 3,
         "powerPlayGoals": 0,
         "powerPlayPoints": 0,
         "shortHandedGoals": 0,
         "gameWinningGoals": 0,
         "avgToi": "0:00",
         "faceoffWinPct": 0,
-        "shotsPerGame": "1.67",
-        "pointsPerGame": "0.33"
+        "shotsPerGame": "1.50",
+        "pointsPerGame": "0.25"
       },
       "L5": {
         "shots": "0.80",
@@ -8854,7 +7195,7 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:29:38.619Z"
+      "lastUpdated": "2026-12-09T00:39:17.479Z"
     },
     {
       "playerId": 8476432,
@@ -8864,21 +7205,21 @@
       "sweaterNumber": 22,
       "season": {
         "playerId": 8476432,
-        "gamesPlayed": 27,
-        "goals": 12,
+        "gamesPlayed": 28,
+        "goals": 13,
         "assists": 4,
-        "points": 16,
-        "shots": 62,
+        "points": 17,
+        "shots": 64,
         "shootingPct": 0,
-        "plusMinus": 3,
+        "plusMinus": 4,
         "powerPlayGoals": 0,
         "powerPlayPoints": 0,
         "shortHandedGoals": 0,
-        "gameWinningGoals": 1,
+        "gameWinningGoals": 2,
         "avgToi": "0:00",
         "faceoffWinPct": 0,
-        "shotsPerGame": "2.30",
-        "pointsPerGame": "0.59"
+        "shotsPerGame": "2.29",
+        "pointsPerGame": "0.61"
       },
       "L5": {
         "shots": "2.80",
@@ -9034,7 +7375,1543 @@
           "powerPlayPoints": 0
         }
       ],
-      "lastUpdated": "2026-12-08T03:29:38.792Z"
+      "lastUpdated": "2026-12-09T00:39:17.697Z"
+    },
+    {
+      "playerId": 8479385,
+      "name": "Jordan Kyrou",
+      "team": "WSH",
+      "position": "R",
+      "sweaterNumber": 25,
+      "season": {
+        "playerId": 8479385,
+        "gamesPlayed": 21,
+        "goals": 5,
+        "assists": 9,
+        "points": 14,
+        "shots": 32,
+        "shootingPct": 0,
+        "plusMinus": -15,
+        "powerPlayGoals": 2,
+        "powerPlayPoints": 6,
+        "shortHandedGoals": 0,
+        "gameWinningGoals": 0,
+        "avgToi": "0:00",
+        "faceoffWinPct": 0,
+        "shotsPerGame": "1.52",
+        "pointsPerGame": "0.67"
+      },
+      "L5": {
+        "shots": "1.60",
+        "points": "1.00",
+        "toi": "14.6",
+        "games": 5
+      },
+      "L10": {
+        "shots": "2.00",
+        "points": "0.70",
+        "toi": "14.7",
+        "games": 10
+      },
+      "recentGames": [
+        {
+          "gameId": 2025021309,
+          "gameDate": "2026-04-16",
+          "opponent": "UTA",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 2,
+          "toi": "13:48",
+          "plusMinus": 2,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021299,
+          "gameDate": "2026-04-14",
+          "opponent": "PIT",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 2,
+          "toi": "13:43",
+          "plusMinus": -1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021286,
+          "gameDate": "2026-04-13",
+          "opponent": "MIN",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 2,
+          "toi": "15:49",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021266,
+          "gameDate": "2026-04-11",
+          "opponent": "CHI",
+          "homeRoad": "R",
+          "goals": 1,
+          "assists": 0,
+          "points": 1,
+          "shots": 1,
+          "toi": "12:41",
+          "plusMinus": 0,
+          "powerPlayGoals": 1,
+          "powerPlayPoints": 1
+        },
+        {
+          "gameId": 2025021253,
+          "gameDate": "2026-04-09",
+          "opponent": "WPG",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 1,
+          "toi": "17:06",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021238,
+          "gameDate": "2026-04-07",
+          "opponent": "COL",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 2,
+          "toi": "14:35",
+          "plusMinus": -2,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021228,
+          "gameDate": "2026-04-05",
+          "opponent": "COL",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 2,
+          "toi": "14:49",
+          "plusMinus": -1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021206,
+          "gameDate": "2026-04-03",
+          "opponent": "ANA",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 5,
+          "toi": "13:06",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021189,
+          "gameDate": "2026-04-01",
+          "opponent": "LAK",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 3,
+          "toi": "16:50",
+          "plusMinus": -1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021177,
+          "gameDate": "2026-03-30",
+          "opponent": "SJS",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 0,
+          "toi": "14:22",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 1
+        }
+      ],
+      "lastUpdated": "2026-12-09T00:39:17.868Z"
+    },
+    {
+      "playerId": 8484186,
+      "name": "Ryan Leonard",
+      "team": "WSH",
+      "position": "R",
+      "sweaterNumber": 9,
+      "season": {
+        "playerId": 8484186,
+        "gamesPlayed": 28,
+        "goals": 12,
+        "assists": 15,
+        "points": 27,
+        "shots": 79,
+        "shootingPct": 0,
+        "plusMinus": -6,
+        "powerPlayGoals": 6,
+        "powerPlayPoints": 12,
+        "shortHandedGoals": 0,
+        "gameWinningGoals": 0,
+        "avgToi": "0:00",
+        "faceoffWinPct": 0,
+        "shotsPerGame": "2.82",
+        "pointsPerGame": "0.96"
+      },
+      "L5": {
+        "shots": "2.60",
+        "points": "0.80",
+        "toi": "15.0",
+        "games": 5
+      },
+      "L10": {
+        "shots": "2.80",
+        "points": "0.90",
+        "toi": "14.4",
+        "games": 10
+      },
+      "recentGames": [
+        {
+          "gameId": 2025021295,
+          "gameDate": "2026-04-14",
+          "opponent": "CBJ",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 2,
+          "toi": "16:05",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021276,
+          "gameDate": "2026-04-12",
+          "opponent": "PIT",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 2,
+          "toi": "15:40",
+          "plusMinus": 2,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021263,
+          "gameDate": "2026-04-11",
+          "opponent": "PIT",
+          "homeRoad": "R",
+          "goals": 2,
+          "assists": 0,
+          "points": 2,
+          "shots": 3,
+          "toi": "14:00",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021245,
+          "gameDate": "2026-04-08",
+          "opponent": "TOR",
+          "homeRoad": "R",
+          "goals": 1,
+          "assists": 0,
+          "points": 1,
+          "shots": 4,
+          "toi": "13:22",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021227,
+          "gameDate": "2026-04-05",
+          "opponent": "NYR",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 2,
+          "toi": "15:58",
+          "plusMinus": -3,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021213,
+          "gameDate": "2026-04-04",
+          "opponent": "BUF",
+          "homeRoad": "H",
+          "goals": 1,
+          "assists": 0,
+          "points": 1,
+          "shots": 2,
+          "toi": "12:55",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021194,
+          "gameDate": "2026-04-02",
+          "opponent": "NJD",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 4,
+          "toi": "13:46",
+          "plusMinus": -1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 1
+        },
+        {
+          "gameId": 2025021184,
+          "gameDate": "2026-03-31",
+          "opponent": "PHI",
+          "homeRoad": "H",
+          "goals": 1,
+          "assists": 1,
+          "points": 2,
+          "shots": 2,
+          "toi": "11:29",
+          "plusMinus": 0,
+          "powerPlayGoals": 1,
+          "powerPlayPoints": 2
+        },
+        {
+          "gameId": 2025021166,
+          "gameDate": "2026-03-28",
+          "opponent": "VGK",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 4,
+          "toi": "15:17",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021146,
+          "gameDate": "2026-03-26",
+          "opponent": "UTA",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 3,
+          "toi": "15:22",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        }
+      ],
+      "lastUpdated": "2026-12-09T00:39:19.052Z"
+    },
+    {
+      "playerId": 8483491,
+      "name": "Ivan Miroshnichenko",
+      "team": "WSH",
+      "position": "L",
+      "sweaterNumber": 63,
+      "season": {
+        "playerId": 8483491,
+        "gamesPlayed": 9,
+        "goals": 2,
+        "assists": 2,
+        "points": 4,
+        "shots": 14,
+        "shootingPct": 0,
+        "plusMinus": 5,
+        "powerPlayGoals": 1,
+        "powerPlayPoints": 1,
+        "shortHandedGoals": 0,
+        "gameWinningGoals": 0,
+        "avgToi": "0:00",
+        "faceoffWinPct": 0,
+        "shotsPerGame": "1.56",
+        "pointsPerGame": "0.44"
+      },
+      "L5": {
+        "shots": "0.80",
+        "points": "0.00",
+        "toi": "10.0",
+        "games": 5
+      },
+      "L10": {
+        "shots": "0.80",
+        "points": "0.30",
+        "toi": "9.4",
+        "games": 10
+      },
+      "recentGames": [
+        {
+          "gameId": 2025021295,
+          "gameDate": "2026-04-14",
+          "opponent": "CBJ",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "toi": "10:36",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021276,
+          "gameDate": "2026-04-12",
+          "opponent": "PIT",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "toi": "7:35",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021263,
+          "gameDate": "2026-04-11",
+          "opponent": "PIT",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 2,
+          "toi": "11:54",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021245,
+          "gameDate": "2026-04-08",
+          "opponent": "TOR",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "toi": "9:19",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021194,
+          "gameDate": "2026-04-02",
+          "opponent": "NJD",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "toi": "10:49",
+          "plusMinus": -2,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021184,
+          "gameDate": "2026-03-31",
+          "opponent": "PHI",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "toi": "6:21",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021166,
+          "gameDate": "2026-03-28",
+          "opponent": "VGK",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 0,
+          "toi": "7:50",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021146,
+          "gameDate": "2026-03-26",
+          "opponent": "UTA",
+          "homeRoad": "R",
+          "goals": 2,
+          "assists": 0,
+          "points": 2,
+          "shots": 3,
+          "toi": "9:45",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021128,
+          "gameDate": "2026-03-24",
+          "opponent": "STL",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "toi": "9:22",
+          "plusMinus": -1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025020771,
+          "gameDate": "2026-01-19",
+          "opponent": "COL",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "toi": "10:43",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        }
+      ],
+      "lastUpdated": "2026-12-09T00:39:19.370Z"
+    },
+    {
+      "playerId": 8471214,
+      "name": "Alex Ovechkin",
+      "team": "WSH",
+      "position": "L",
+      "sweaterNumber": 8,
+      "season": {
+        "playerId": 8471214,
+        "gamesPlayed": 28,
+        "goals": 2,
+        "assists": 7,
+        "points": 9,
+        "shots": 41,
+        "shootingPct": 0,
+        "plusMinus": -3,
+        "powerPlayGoals": 1,
+        "powerPlayPoints": 2,
+        "shortHandedGoals": 0,
+        "gameWinningGoals": 0,
+        "avgToi": "0:00",
+        "faceoffWinPct": 0,
+        "shotsPerGame": "1.46",
+        "pointsPerGame": "0.32"
+      },
+      "L5": {
+        "shots": "4.00",
+        "points": "0.60",
+        "toi": "16.8",
+        "games": 5
+      },
+      "L10": {
+        "shots": "3.80",
+        "points": "1.10",
+        "toi": "17.1",
+        "games": 10
+      },
+      "recentGames": [
+        {
+          "gameId": 2025021295,
+          "gameDate": "2026-04-14",
+          "opponent": "CBJ",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 4,
+          "toi": "18:48",
+          "plusMinus": -1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 1
+        },
+        {
+          "gameId": 2025021276,
+          "gameDate": "2026-04-12",
+          "opponent": "PIT",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 3,
+          "toi": "16:11",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021263,
+          "gameDate": "2026-04-11",
+          "opponent": "PIT",
+          "homeRoad": "R",
+          "goals": 1,
+          "assists": 0,
+          "points": 1,
+          "shots": 7,
+          "toi": "14:59",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021245,
+          "gameDate": "2026-04-08",
+          "opponent": "TOR",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 3,
+          "toi": "16:36",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021227,
+          "gameDate": "2026-04-05",
+          "opponent": "NYR",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 3,
+          "toi": "17:26",
+          "plusMinus": -1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021213,
+          "gameDate": "2026-04-04",
+          "opponent": "BUF",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 2,
+          "points": 2,
+          "shots": 4,
+          "toi": "17:01",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021194,
+          "gameDate": "2026-04-02",
+          "opponent": "NJD",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 4,
+          "toi": "18:05",
+          "plusMinus": -2,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021184,
+          "gameDate": "2026-03-31",
+          "opponent": "PHI",
+          "homeRoad": "H",
+          "goals": 2,
+          "assists": 0,
+          "points": 2,
+          "shots": 3,
+          "toi": "15:44",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021166,
+          "gameDate": "2026-03-28",
+          "opponent": "VGK",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 2,
+          "toi": "17:35",
+          "plusMinus": -2,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 1
+        },
+        {
+          "gameId": 2025021146,
+          "gameDate": "2026-03-26",
+          "opponent": "UTA",
+          "homeRoad": "R",
+          "goals": 3,
+          "assists": 0,
+          "points": 3,
+          "shots": 5,
+          "toi": "18:27",
+          "plusMinus": 3,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        }
+      ],
+      "lastUpdated": "2026-12-09T00:39:19.643Z"
+    },
+    {
+      "playerId": 8481656,
+      "name": "Aliaksei Protas",
+      "team": "WSH",
+      "position": "L",
+      "sweaterNumber": 21,
+      "season": {
+        "playerId": 8481656,
+        "gamesPlayed": 28,
+        "goals": 3,
+        "assists": 12,
+        "points": 15,
+        "shots": 48,
+        "shootingPct": 0,
+        "plusMinus": 4,
+        "powerPlayGoals": 0,
+        "powerPlayPoints": 0,
+        "shortHandedGoals": 0,
+        "gameWinningGoals": 1,
+        "avgToi": "0:00",
+        "faceoffWinPct": 0,
+        "shotsPerGame": "1.71",
+        "pointsPerGame": "0.54"
+      },
+      "L5": {
+        "shots": "1.60",
+        "points": "0.60",
+        "toi": "17.4",
+        "games": 5
+      },
+      "L10": {
+        "shots": "1.80",
+        "points": "0.50",
+        "toi": "17.2",
+        "games": 10
+      },
+      "recentGames": [
+        {
+          "gameId": 2025021295,
+          "gameDate": "2026-04-14",
+          "opponent": "CBJ",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 2,
+          "toi": "16:30",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021276,
+          "gameDate": "2026-04-12",
+          "opponent": "PIT",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "toi": "19:18",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021263,
+          "gameDate": "2026-04-11",
+          "opponent": "PIT",
+          "homeRoad": "R",
+          "goals": 1,
+          "assists": 1,
+          "points": 2,
+          "shots": 2,
+          "toi": "16:24",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021245,
+          "gameDate": "2026-04-08",
+          "opponent": "TOR",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 1,
+          "toi": "17:38",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021227,
+          "gameDate": "2026-04-05",
+          "opponent": "NYR",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 2,
+          "toi": "17:05",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021213,
+          "gameDate": "2026-04-04",
+          "opponent": "BUF",
+          "homeRoad": "H",
+          "goals": 1,
+          "assists": 1,
+          "points": 2,
+          "shots": 4,
+          "toi": "16:15",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021166,
+          "gameDate": "2026-03-28",
+          "opponent": "VGK",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "toi": "6:27",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021146,
+          "gameDate": "2026-03-26",
+          "opponent": "UTA",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 2,
+          "toi": "20:03",
+          "plusMinus": 2,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021128,
+          "gameDate": "2026-03-24",
+          "opponent": "STL",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "toi": "21:36",
+          "plusMinus": -1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021111,
+          "gameDate": "2026-03-22",
+          "opponent": "COL",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 3,
+          "toi": "20:37",
+          "plusMinus": -2,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        }
+      ],
+      "lastUpdated": "2026-12-09T00:39:19.845Z"
+    },
+    {
+      "playerId": 8484999,
+      "name": "Ilya Protas",
+      "team": "WSH",
+      "position": "L",
+      "sweaterNumber": 62,
+      "season": {
+        "playerId": 8484999,
+        "gamesPlayed": 28,
+        "goals": 4,
+        "assists": 11,
+        "points": 15,
+        "shots": 27,
+        "shootingPct": 0,
+        "plusMinus": -3,
+        "powerPlayGoals": 1,
+        "powerPlayPoints": 7,
+        "shortHandedGoals": 0,
+        "gameWinningGoals": 0,
+        "avgToi": "0:00",
+        "faceoffWinPct": 0,
+        "shotsPerGame": "0.96",
+        "pointsPerGame": "0.54"
+      },
+      "L5": {
+        "shots": "1.75",
+        "points": "1.00",
+        "toi": "15.9",
+        "games": 4
+      },
+      "L10": {
+        "shots": "1.75",
+        "points": "1.00",
+        "toi": "15.9",
+        "games": 4
+      },
+      "recentGames": [
+        {
+          "gameId": 2025021295,
+          "gameDate": "2026-04-14",
+          "opponent": "CBJ",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "toi": "16:06",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021276,
+          "gameDate": "2026-04-12",
+          "opponent": "PIT",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 3,
+          "toi": "15:45",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021263,
+          "gameDate": "2026-04-11",
+          "opponent": "PIT",
+          "homeRoad": "R",
+          "goals": 1,
+          "assists": 2,
+          "points": 3,
+          "shots": 3,
+          "toi": "16:06",
+          "plusMinus": 0,
+          "powerPlayGoals": 1,
+          "powerPlayPoints": 1
+        },
+        {
+          "gameId": 2025021245,
+          "gameDate": "2026-04-08",
+          "opponent": "TOR",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 0,
+          "toi": "15:37",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        }
+      ],
+      "lastUpdated": "2026-12-09T00:39:20.112Z"
+    },
+    {
+      "playerId": 8482088,
+      "name": "Justin Sourdif",
+      "team": "WSH",
+      "position": "C",
+      "sweaterNumber": 34,
+      "season": {
+        "playerId": 8482088,
+        "gamesPlayed": 26,
+        "goals": 4,
+        "assists": 5,
+        "points": 9,
+        "shots": 31,
+        "shootingPct": 0,
+        "plusMinus": 2,
+        "powerPlayGoals": 0,
+        "powerPlayPoints": 0,
+        "shortHandedGoals": 0,
+        "gameWinningGoals": 0,
+        "avgToi": "0:00",
+        "faceoffWinPct": 0,
+        "shotsPerGame": "1.19",
+        "pointsPerGame": "0.35"
+      },
+      "L5": {
+        "shots": "0.80",
+        "points": "0.40",
+        "toi": "15.1",
+        "games": 5
+      },
+      "L10": {
+        "shots": "0.90",
+        "points": "0.50",
+        "toi": "15.8",
+        "games": 10
+      },
+      "recentGames": [
+        {
+          "gameId": 2025021295,
+          "gameDate": "2026-04-14",
+          "opponent": "CBJ",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "toi": "16:05",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021276,
+          "gameDate": "2026-04-12",
+          "opponent": "PIT",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "toi": "13:06",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021263,
+          "gameDate": "2026-04-11",
+          "opponent": "PIT",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 0,
+          "toi": "17:54",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021245,
+          "gameDate": "2026-04-08",
+          "opponent": "TOR",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 1,
+          "toi": "12:54",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021227,
+          "gameDate": "2026-04-05",
+          "opponent": "NYR",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 2,
+          "toi": "15:29",
+          "plusMinus": -2,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021213,
+          "gameDate": "2026-04-04",
+          "opponent": "BUF",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 0,
+          "toi": "15:25",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021194,
+          "gameDate": "2026-04-02",
+          "opponent": "NJD",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "toi": "15:22",
+          "plusMinus": -2,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021184,
+          "gameDate": "2026-03-31",
+          "opponent": "PHI",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "toi": "19:16",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021166,
+          "gameDate": "2026-03-28",
+          "opponent": "VGK",
+          "homeRoad": "R",
+          "goals": 1,
+          "assists": 1,
+          "points": 2,
+          "shots": 4,
+          "toi": "17:34",
+          "plusMinus": 0,
+          "powerPlayGoals": 1,
+          "powerPlayPoints": 1
+        },
+        {
+          "gameId": 2025021146,
+          "gameDate": "2026-03-26",
+          "opponent": "UTA",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "toi": "14:30",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        }
+      ],
+      "lastUpdated": "2026-12-09T00:39:21.286Z"
+    },
+    {
+      "playerId": 8478440,
+      "name": "Dylan Strome",
+      "team": "WSH",
+      "position": "C",
+      "sweaterNumber": 17,
+      "season": {
+        "playerId": 8478440,
+        "gamesPlayed": 28,
+        "goals": 7,
+        "assists": 16,
+        "points": 23,
+        "shots": 56,
+        "shootingPct": 0,
+        "plusMinus": -9,
+        "powerPlayGoals": 0,
+        "powerPlayPoints": 6,
+        "shortHandedGoals": 0,
+        "gameWinningGoals": 2,
+        "avgToi": "0:00",
+        "faceoffWinPct": 0,
+        "shotsPerGame": "2.00",
+        "pointsPerGame": "0.82"
+      },
+      "L5": {
+        "shots": "1.00",
+        "points": "0.60",
+        "toi": "16.3",
+        "games": 5
+      },
+      "L10": {
+        "shots": "1.20",
+        "points": "0.70",
+        "toi": "16.9",
+        "games": 10
+      },
+      "recentGames": [
+        {
+          "gameId": 2025021295,
+          "gameDate": "2026-04-14",
+          "opponent": "CBJ",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 2,
+          "toi": "16:42",
+          "plusMinus": -1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021276,
+          "gameDate": "2026-04-12",
+          "opponent": "PIT",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "toi": "14:32",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021263,
+          "gameDate": "2026-04-11",
+          "opponent": "PIT",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 2,
+          "toi": "20:01",
+          "plusMinus": -1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 1
+        },
+        {
+          "gameId": 2025021245,
+          "gameDate": "2026-04-08",
+          "opponent": "TOR",
+          "homeRoad": "R",
+          "goals": 1,
+          "assists": 1,
+          "points": 2,
+          "shots": 1,
+          "toi": "16:34",
+          "plusMinus": 2,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021227,
+          "gameDate": "2026-04-05",
+          "opponent": "NYR",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "toi": "13:35",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021213,
+          "gameDate": "2026-04-04",
+          "opponent": "BUF",
+          "homeRoad": "H",
+          "goals": 1,
+          "assists": 0,
+          "points": 1,
+          "shots": 4,
+          "toi": "16:38",
+          "plusMinus": 2,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021194,
+          "gameDate": "2026-04-02",
+          "opponent": "NJD",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "toi": "17:12",
+          "plusMinus": -2,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021184,
+          "gameDate": "2026-03-31",
+          "opponent": "PHI",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 0,
+          "toi": "16:17",
+          "plusMinus": -1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021166,
+          "gameDate": "2026-03-28",
+          "opponent": "VGK",
+          "homeRoad": "R",
+          "goals": 1,
+          "assists": 0,
+          "points": 1,
+          "shots": 2,
+          "toi": "19:10",
+          "plusMinus": -1,
+          "powerPlayGoals": 1,
+          "powerPlayPoints": 1
+        },
+        {
+          "gameId": 2025021146,
+          "gameDate": "2026-03-26",
+          "opponent": "UTA",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 2,
+          "points": 2,
+          "shots": 1,
+          "toi": "18:07",
+          "plusMinus": 3,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        }
+      ],
+      "lastUpdated": "2026-12-09T00:39:21.505Z"
+    },
+    {
+      "playerId": 8477949,
+      "name": "Alex Tuch",
+      "team": "WSH",
+      "position": "R",
+      "sweaterNumber": 89,
+      "season": {
+        "playerId": 8477949,
+        "gamesPlayed": 28,
+        "goals": 16,
+        "assists": 9,
+        "points": 25,
+        "shots": 68,
+        "shootingPct": 0,
+        "plusMinus": 5,
+        "powerPlayGoals": 1,
+        "powerPlayPoints": 4,
+        "shortHandedGoals": 0,
+        "gameWinningGoals": 6,
+        "avgToi": "0:00",
+        "faceoffWinPct": 0,
+        "shotsPerGame": "2.43",
+        "pointsPerGame": "0.89"
+      },
+      "L5": {
+        "shots": "2.60",
+        "points": "1.00",
+        "toi": "20.1",
+        "games": 5
+      },
+      "L10": {
+        "shots": "2.60",
+        "points": "0.70",
+        "toi": "19.9",
+        "games": 10
+      },
+      "recentGames": [
+        {
+          "gameId": 2025021301,
+          "gameDate": "2026-04-15",
+          "opponent": "DAL",
+          "homeRoad": "H",
+          "goals": 1,
+          "assists": 0,
+          "points": 1,
+          "shots": 1,
+          "toi": "20:36",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021288,
+          "gameDate": "2026-04-13",
+          "opponent": "CHI",
+          "homeRoad": "R",
+          "goals": 1,
+          "assists": 1,
+          "points": 2,
+          "shots": 3,
+          "toi": "21:23",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021247,
+          "gameDate": "2026-04-09",
+          "opponent": "CBJ",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 2,
+          "toi": "21:16",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021244,
+          "gameDate": "2026-04-08",
+          "opponent": "NYR",
+          "homeRoad": "R",
+          "goals": 1,
+          "assists": 0,
+          "points": 1,
+          "shots": 1,
+          "toi": "19:05",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021229,
+          "gameDate": "2026-04-06",
+          "opponent": "TBL",
+          "homeRoad": "H",
+          "goals": 1,
+          "assists": 0,
+          "points": 1,
+          "shots": 6,
+          "toi": "17:59",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021213,
+          "gameDate": "2026-04-04",
+          "opponent": "WSH",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 5,
+          "toi": "16:20",
+          "plusMinus": 1,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021191,
+          "gameDate": "2026-04-02",
+          "opponent": "OTT",
+          "homeRoad": "R",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 1,
+          "toi": "18:57",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021179,
+          "gameDate": "2026-03-31",
+          "opponent": "NYI",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 1,
+          "points": 1,
+          "shots": 0,
+          "toi": "20:25",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021159,
+          "gameDate": "2026-03-28",
+          "opponent": "SEA",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 3,
+          "toi": "24:32",
+          "plusMinus": 0,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        },
+        {
+          "gameId": 2025021150,
+          "gameDate": "2026-03-27",
+          "opponent": "DET",
+          "homeRoad": "H",
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "shots": 4,
+          "toi": "18:51",
+          "plusMinus": 2,
+          "powerPlayGoals": 0,
+          "powerPlayPoints": 0
+        }
+      ],
+      "lastUpdated": "2026-12-09T00:39:21.687Z"
     }
   ]
 }
