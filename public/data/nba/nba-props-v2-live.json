@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:53:58.335Z",
+  "generated_at": "2026-12-16T09:05:42.528Z",
   "model_version": "nba_phase3.5_mixed_logistic_lgbm_v1_20251125",
   "source": "Phase 3.5: Logistic PRA + LightGBM per-market",
   "filters": {
@@ -1809,42 +1809,6 @@
       "L10_sample_size": 10
     },
     {
-      "player": "Jamal Murray",
-      "team": "Denver Nuggets",
-      "opponent": "Los Angeles Clippers",
-      "propType": "points",
-      "prediction": 0.5779806702697375,
-      "modelProbability": 0.5779806702697375,
-      "vegasLine": 20.5,
-      "betSide": "OVER",
-      "edge": 5.874990103896827,
-      "confidence": 58,
-      "odds": -108,
-      "book": "fanduel",
-      "game": "Denver Nuggets @ Los Angeles Clippers",
-      "gameTime": "2025-04-25T02:00:00Z",
-      "model": "points_lightgbm",
-      "threshold": 0.57,
-      "kellyStake": 6,
-      "kellyFraction": 0.12219979416105414,
-      "modelVersion": "points_v1",
-      "hitRates": {
-        "L5_hitRate": 40,
-        "L5_avg": 24,
-        "L5_games": 5,
-        "L10_hitRate": 50,
-        "L10_avg": 25.6,
-        "L10_games": 10,
-        "L20_hitRate": 60,
-        "L20_avg": 26.1,
-        "L20_games": 20
-      },
-      "L5_over_pct": 0.4,
-      "L10_over_pct": 0.5,
-      "L5_sample_size": 5,
-      "L10_sample_size": 10
-    },
-    {
       "player": "Norman Powell",
       "team": "Denver Nuggets",
       "opponent": "Los Angeles Clippers",
@@ -1913,6 +1877,42 @@
       },
       "L5_over_pct": 0.6,
       "L10_over_pct": 0.4,
+      "L5_sample_size": 5,
+      "L10_sample_size": 10
+    },
+    {
+      "player": "Nikola Jokic",
+      "team": "Denver Nuggets",
+      "opponent": "Los Angeles Clippers",
+      "propType": "assists",
+      "prediction": 0.5478408657991162,
+      "modelProbability": 0.5478408657991162,
+      "vegasLine": 9.5,
+      "betSide": "OVER",
+      "edge": 6.707163502988539,
+      "confidence": 55,
+      "odds": 108,
+      "book": "fanduel",
+      "game": "Denver Nuggets @ Los Angeles Clippers",
+      "gameTime": "2025-04-25T02:00:00Z",
+      "model": "assists_logistic_pra",
+      "threshold": 0.534,
+      "kellyStake": 6,
+      "kellyFraction": 0.12917500079829786,
+      "modelVersion": "assists_logistic",
+      "hitRates": {
+        "L5_hitRate": 60,
+        "L5_avg": 8.8,
+        "L5_games": 5,
+        "L10_hitRate": 50,
+        "L10_avg": 8.4,
+        "L10_games": 10,
+        "L20_hitRate": 45,
+        "L20_avg": 8.8,
+        "L20_games": 20
+      },
+      "L5_over_pct": 0.6,
+      "L10_over_pct": 0.5,
       "L5_sample_size": 5,
       "L10_sample_size": 10
     },
@@ -2029,12 +2029,12 @@
       "team": "Los Angeles Clippers",
       "opponent": "Denver Nuggets",
       "propType": "assists",
-      "prediction": 0.5777809050251821,
-      "modelProbability": 0.5777809050251821,
+      "prediction": 0.5591432951743497,
+      "modelProbability": 0.5591432951743497,
       "vegasLine": 2.5,
       "betSide": "OVER",
-      "edge": 16.11142383585154,
-      "confidence": 58,
+      "edge": 14.2476628507683,
+      "confidence": 56,
       "odds": 140,
       "book": "fanduel",
       "game": "Denver Nuggets @ Los Angeles Clippers",
@@ -2042,7 +2042,7 @@
       "model": "assists_logistic_pra",
       "threshold": 0.534,
       "kellyStake": 6,
-      "kellyFraction": 0.2761958371860264,
+      "kellyFraction": 0.24424564887031375,
       "modelVersion": "assists_logistic",
       "hitRates": {
         "L5_hitRate": 40,
@@ -2064,9 +2064,9 @@
   "stats": {
     "total_picks": 57,
     "by_market": {
-      "points": 15,
+      "points": 14,
       "rebounds": 25,
-      "assists": 17
+      "assists": 18
     },
     "errors": 0
   }
