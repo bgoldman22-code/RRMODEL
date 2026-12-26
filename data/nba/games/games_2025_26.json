@@ -2,114 +2,458 @@
   {
     "gameId": "401909097",
     "date": "2026-12-25T17:00Z",
-    "status": "STATUS_IN_PROGRESS",
+    "status": "STATUS_FINAL",
     "homeTeam": {
       "id": "18",
       "name": "New York Knicks",
       "abbreviation": "NY",
-      "score": "61",
-      "record": "15-15"
+      "score": "91",
+      "record": "15-16"
     },
     "awayTeam": {
       "id": "24",
       "name": "San Antonio Spurs",
       "abbreviation": "SA",
-      "score": "68",
-      "record": "26-6"
+      "score": "93",
+      "record": "27-6"
     },
     "venue": "Madison Square Garden",
     "attendance": 19812,
+    "homeStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 49,
+      "offRebounds": 11,
+      "defRebounds": 38,
+      "assists": 20,
+      "steals": 8,
+      "blocks": 3,
+      "turnovers": 14,
+      "fouls": 30
+    },
+    "awayStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 46,
+      "offRebounds": 12,
+      "defRebounds": 34,
+      "assists": 20,
+      "steals": 8,
+      "blocks": 6,
+      "turnovers": 14,
+      "fouls": 19
+    },
     "highAltitude": false,
     "altitudeAdjustment": 0.0
   },
   {
     "gameId": "401909098",
     "date": "2026-12-25T19:30Z",
-    "status": "STATUS_SCHEDULED",
+    "status": "STATUS_FINAL",
     "homeTeam": {
       "id": "2",
       "name": "Boston Celtics",
       "abbreviation": "BOS",
-      "score": "0",
-      "record": "22-8"
+      "score": "131",
+      "record": "23-8"
     },
     "awayTeam": {
       "id": "14",
       "name": "Miami Heat",
       "abbreviation": "MIA",
-      "score": "0",
-      "record": "20-10"
+      "score": "85",
+      "record": "20-11"
     },
     "venue": "TD Garden",
-    "attendance": 0,
+    "attendance": 19156,
+    "homeStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 54,
+      "offRebounds": 14,
+      "defRebounds": 40,
+      "assists": 29,
+      "steals": 9,
+      "blocks": 8,
+      "turnovers": 12,
+      "fouls": 15
+    },
+    "awayStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 34,
+      "offRebounds": 9,
+      "defRebounds": 25,
+      "assists": 19,
+      "steals": 8,
+      "blocks": 3,
+      "turnovers": 19,
+      "fouls": 14
+    },
     "highAltitude": false,
     "altitudeAdjustment": 0.0
   },
   {
     "gameId": "401909099",
     "date": "2026-12-25T22:00Z",
-    "status": "STATUS_SCHEDULED",
+    "status": "STATUS_FINAL",
     "homeTeam": {
       "id": "13",
       "name": "Los Angeles Lakers",
       "abbreviation": "LAL",
-      "score": "0",
-      "record": "23-7"
+      "score": "104",
+      "record": "23-8"
     },
     "awayTeam": {
       "id": "20",
       "name": "Philadelphia 76ers",
       "abbreviation": "PHI",
-      "score": "0",
-      "record": "19-11"
+      "score": "126",
+      "record": "20-11"
     },
     "venue": "crypto.com Arena",
-    "attendance": 0,
+    "attendance": 19057,
+    "homeStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 47,
+      "offRebounds": 21,
+      "defRebounds": 26,
+      "assists": 20,
+      "steals": 7,
+      "blocks": 7,
+      "turnovers": 18,
+      "fouls": 24
+    },
+    "awayStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 46,
+      "offRebounds": 14,
+      "defRebounds": 32,
+      "assists": 27,
+      "steals": 10,
+      "blocks": 5,
+      "turnovers": 12,
+      "fouls": 19
+    },
     "highAltitude": false,
     "altitudeAdjustment": 0.0
   },
   {
     "gameId": "401909100",
     "date": "2026-12-26T01:00Z",
-    "status": "STATUS_SCHEDULED",
+    "status": "STATUS_FINAL",
     "homeTeam": {
       "id": "16",
       "name": "Minnesota Timberwolves",
       "abbreviation": "MIN",
-      "score": "0",
-      "record": "21-10"
+      "score": "107",
+      "record": "21-11"
     },
     "awayTeam": {
       "id": "25",
       "name": "Oklahoma City Thunder",
       "abbreviation": "OKC",
-      "score": "0",
-      "record": "16-14"
+      "score": "114",
+      "record": "17-14"
     },
     "venue": "Target Center",
-    "attendance": 0,
+    "attendance": 18978,
+    "homeStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 44,
+      "offRebounds": 14,
+      "defRebounds": 30,
+      "assists": 27,
+      "steals": 5,
+      "blocks": 6,
+      "turnovers": 18,
+      "fouls": 17
+    },
+    "awayStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 42,
+      "offRebounds": 12,
+      "defRebounds": 30,
+      "assists": 26,
+      "steals": 12,
+      "blocks": 5,
+      "turnovers": 14,
+      "fouls": 15
+    },
     "highAltitude": false,
     "altitudeAdjustment": 0.0
   },
   {
     "gameId": "401909101",
     "date": "2026-12-26T03:30Z",
-    "status": "STATUS_SCHEDULED",
+    "status": "STATUS_FINAL",
     "homeTeam": {
       "id": "9",
       "name": "Golden State Warriors",
       "abbreviation": "GS",
-      "score": "0",
-      "record": "15-15"
+      "score": "108",
+      "record": "15-16"
     },
     "awayTeam": {
       "id": "7",
       "name": "Denver Nuggets",
       "abbreviation": "DEN",
-      "score": "0",
-      "record": "16-12"
+      "score": "116",
+      "record": "17-12"
     },
     "venue": "Chase Center",
+    "attendance": 18064,
+    "homeStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 43,
+      "offRebounds": 16,
+      "defRebounds": 27,
+      "assists": 28,
+      "steals": 8,
+      "blocks": 3,
+      "turnovers": 18,
+      "fouls": 18
+    },
+    "awayStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 45,
+      "offRebounds": 19,
+      "defRebounds": 26,
+      "assists": 29,
+      "steals": 16,
+      "blocks": 6,
+      "turnovers": 14,
+      "fouls": 20
+    },
+    "highAltitude": false,
+    "altitudeAdjustment": 0.0
+  },
+  {
+    "gameId": "401910187",
+    "date": "2026-12-26T18:00Z",
+    "status": "STATUS_IN_PROGRESS",
+    "homeTeam": {
+      "id": "27",
+      "name": "Washington Wizards",
+      "abbreviation": "WSH",
+      "score": "13",
+      "record": "11-20"
+    },
+    "awayTeam": {
+      "id": "22",
+      "name": "Portland Trail Blazers",
+      "abbreviation": "POR",
+      "score": "6",
+      "record": "17-13"
+    },
+    "venue": "Capital One Arena",
+    "attendance": 0,
+    "highAltitude": false,
+    "altitudeAdjustment": 0.0
+  },
+  {
+    "gameId": "401910188",
+    "date": "2026-12-26T20:30Z",
+    "status": "STATUS_SCHEDULED",
+    "homeTeam": {
+      "id": "1",
+      "name": "Atlanta Hawks",
+      "abbreviation": "ATL",
+      "score": "0",
+      "record": "18-11"
+    },
+    "awayTeam": {
+      "id": "30",
+      "name": "Charlotte Hornets",
+      "abbreviation": "CHA",
+      "score": "0",
+      "record": "11-18"
+    },
+    "venue": "State Farm Arena",
+    "attendance": 0,
+    "highAltitude": false,
+    "altitudeAdjustment": 0.0
+  },
+  {
+    "gameId": "401910189",
+    "date": "2026-12-26T22:00Z",
+    "status": "STATUS_SCHEDULED",
+    "homeTeam": {
+      "id": "26",
+      "name": "Utah Jazz",
+      "abbreviation": "UTAH",
+      "score": "0",
+      "record": "8-23"
+    },
+    "awayTeam": {
+      "id": "11",
+      "name": "Indiana Pacers",
+      "abbreviation": "IND",
+      "score": "0",
+      "record": "13-17"
+    },
+    "venue": "Delta Center",
+    "attendance": 0,
+    "highAltitude": false,
+    "altitudeAdjustment": 0.0
+  },
+  {
+    "gameId": "401910190",
+    "date": "2026-12-26T23:00Z",
+    "status": "STATUS_SCHEDULED",
+    "homeTeam": {
+      "id": "17",
+      "name": "Brooklyn Nets",
+      "abbreviation": "BKN",
+      "score": "0",
+      "record": "11-19"
+    },
+    "awayTeam": {
+      "id": "3",
+      "name": "New Orleans Pelicans",
+      "abbreviation": "NO",
+      "score": "0",
+      "record": "8-24"
+    },
+    "venue": "Barclays Center",
+    "attendance": 0,
+    "highAltitude": false,
+    "altitudeAdjustment": 0.0
+  },
+  {
+    "gameId": "401910191",
+    "date": "2026-12-27T00:00Z",
+    "status": "STATUS_SCHEDULED",
+    "homeTeam": {
+      "id": "19",
+      "name": "Orlando Magic",
+      "abbreviation": "ORL",
+      "score": "0",
+      "record": "15-14"
+    },
+    "awayTeam": {
+      "id": "28",
+      "name": "Toronto Raptors",
+      "abbreviation": "TOR",
+      "score": "0",
+      "record": "12-18"
+    },
+    "venue": "Kia Center",
+    "attendance": 0,
+    "highAltitude": false,
+    "altitudeAdjustment": 0.0
+  },
+  {
+    "gameId": "401910192",
+    "date": "2026-12-27T01:00Z",
+    "status": "STATUS_SCHEDULED",
+    "homeTeam": {
+      "id": "4",
+      "name": "Chicago Bulls",
+      "abbreviation": "CHI",
+      "score": "0",
+      "record": "13-17"
+    },
+    "awayTeam": {
+      "id": "8",
+      "name": "Detroit Pistons",
+      "abbreviation": "DET",
+      "score": "0",
+      "record": "17-13"
+    },
+    "venue": "United Center",
+    "attendance": 0,
+    "highAltitude": false,
+    "altitudeAdjustment": 0.0
+  },
+  {
+    "gameId": "401910193",
+    "date": "2026-12-27T01:00Z",
+    "status": "STATUS_SCHEDULED",
+    "homeTeam": {
+      "id": "6",
+      "name": "Dallas Mavericks",
+      "abbreviation": "DAL",
+      "score": "0",
+      "record": "18-11"
+    },
+    "awayTeam": {
+      "id": "21",
+      "name": "Phoenix Suns",
+      "abbreviation": "PHX",
+      "score": "0",
+      "record": "15-15"
+    },
+    "venue": "American Airlines Center",
+    "attendance": 0,
+    "highAltitude": false,
+    "altitudeAdjustment": 0.0
+  },
+  {
+    "gameId": "401910194",
+    "date": "2026-12-27T03:30Z",
+    "status": "STATUS_SCHEDULED",
+    "homeTeam": {
+      "id": "12",
+      "name": "LA Clippers",
+      "abbreviation": "LAC",
+      "score": "0",
+      "record": "6-23"
+    },
+    "awayTeam": {
+      "id": "29",
+      "name": "Memphis Grizzlies",
+      "abbreviation": "MEM",
+      "score": "0",
+      "record": "21-11"
+    },
+    "venue": "Intuit Dome",
     "attendance": 0,
     "highAltitude": false,
     "altitudeAdjustment": 0.0
