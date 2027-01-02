@@ -1,25 +1,121 @@
 [
   {
-    "gameId": "401910226",
-    "date": "2026-12-31T18:00Z",
+    "gameId": "401910235",
+    "date": "2027-01-01T22:00Z",
     "status": "STATUS_FINAL",
     "homeTeam": {
-      "id": "30",
-      "name": "Charlotte Hornets",
-      "abbreviation": "CHA",
-      "score": "93",
-      "record": "14-19"
+      "id": "27",
+      "name": "Washington Wizards",
+      "abbreviation": "WSH",
+      "score": "101",
+      "record": "12-23"
     },
     "awayTeam": {
       "id": "24",
       "name": "San Antonio Spurs",
       "abbreviation": "SA",
-      "score": "115",
-      "record": "30-6"
+      "score": "120",
+      "record": "31-6"
     },
-    "venue": "Spectrum Center",
-    "attendance": 19682,
+    "venue": "Capital One Arena",
+    "attendance": 20028,
     "homeStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 39,
+      "offRebounds": 10,
+      "defRebounds": 29,
+      "assists": 25,
+      "steals": 7,
+      "blocks": 3,
+      "turnovers": 13,
+      "fouls": 20
+    },
+    "awayStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 46,
+      "offRebounds": 11,
+      "defRebounds": 35,
+      "assists": 31,
+      "steals": 11,
+      "blocks": 5,
+      "turnovers": 11,
+      "fouls": 15
+    },
+    "highAltitude": false,
+    "altitudeAdjustment": 0,
+    "gamePace": 1.5,
+    "homePossessions": 1.5,
+    "awayPossessions": 1.5,
+    "homeAdvanced": {
+      "pace": 1.5,
+      "offRtg": 0,
+      "defRtg": 0,
+      "netRtg": null,
+      "efg": null,
+      "ts": null,
+      "tovPct": 100,
+      "orbPct": 22.22222222222222,
+      "ftFga": null
+    },
+    "awayAdvanced": {
+      "pace": 1.5,
+      "offRtg": 0,
+      "defRtg": 0,
+      "netRtg": null,
+      "efg": null,
+      "ts": null,
+      "tovPct": 100,
+      "orbPct": 27.500000000000004,
+      "ftFga": null
+    }
+  },
+  {
+    "gameId": "401910236",
+    "date": "2027-01-02T00:30Z",
+    "status": "STATUS_FINAL",
+    "homeTeam": {
+      "id": "8",
+      "name": "Detroit Pistons",
+      "abbreviation": "DET",
+      "score": "119",
+      "record": "21-13"
+    },
+    "awayTeam": {
+      "id": "19",
+      "name": "Orlando Magic",
+      "abbreviation": "ORL",
+      "score": "104",
+      "record": "18-16"
+    },
+    "venue": "Little Caesars Arena",
+    "attendance": 20178,
+    "homeStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 44,
+      "offRebounds": 11,
+      "defRebounds": 33,
+      "assists": 34,
+      "steals": 5,
+      "blocks": 6,
+      "turnovers": 7,
+      "fouls": 21
+    },
+    "awayStats": {
       "fgm": 0,
       "fga": 0,
       "fg3m": 0,
@@ -29,157 +125,77 @@
       "rebounds": 36,
       "offRebounds": 8,
       "defRebounds": 28,
-      "assists": 20,
-      "steals": 3,
+      "assists": 28,
+      "steals": 4,
       "blocks": 4,
-      "turnovers": 12,
-      "fouls": 21
-    },
-    "awayStats": {
-      "fgm": 0,
-      "fga": 0,
-      "fg3m": 0,
-      "fg3a": 0,
-      "ftm": 0,
-      "fta": 0,
-      "rebounds": 43,
-      "offRebounds": 9,
-      "defRebounds": 34,
-      "assists": 31,
-      "steals": 9,
-      "blocks": 6,
-      "turnovers": 9,
-      "fouls": 18
+      "turnovers": 11,
+      "fouls": 20
     },
     "highAltitude": false,
     "altitudeAdjustment": 0,
-    "gamePace": 2,
-    "homePossessions": 2,
-    "awayPossessions": 2,
+    "gamePace": -0.5,
+    "homePossessions": -0.5,
+    "awayPossessions": -0.5,
     "homeAdvanced": {
-      "pace": 2,
-      "offRtg": 0,
-      "defRtg": 0,
-      "netRtg": null,
-      "efg": null,
-      "ts": null,
-      "tovPct": 100,
-      "orbPct": 19.047619047619047,
-      "ftFga": null
-    },
-    "awayAdvanced": {
-      "pace": 2,
-      "offRtg": 0,
-      "defRtg": 0,
-      "netRtg": null,
-      "efg": null,
-      "ts": null,
-      "tovPct": 100,
-      "orbPct": 24.324324324324326,
-      "ftFga": null
-    }
-  },
-  {
-    "gameId": "401910227",
-    "date": "2026-12-31T20:00Z",
-    "status": "STATUS_FINAL",
-    "homeTeam": {
-      "id": "1",
-      "name": "Atlanta Hawks",
-      "abbreviation": "ATL",
-      "score": "128",
-      "record": "20-13"
-    },
-    "awayTeam": {
-      "id": "15",
-      "name": "Milwaukee Bucks",
-      "abbreviation": "MIL",
-      "score": "111",
-      "record": "5-30"
-    },
-    "venue": "State Farm Arena",
-    "attendance": 16592,
-    "homeStats": {
-      "fgm": 0,
-      "fga": 0,
-      "fg3m": 0,
-      "fg3a": 0,
-      "ftm": 0,
-      "fta": 0,
-      "rebounds": 49,
-      "offRebounds": 14,
-      "defRebounds": 35,
-      "assists": 34,
-      "steals": 8,
-      "blocks": 4,
-      "turnovers": 8,
-      "fouls": 14
-    },
-    "awayStats": {
-      "fgm": 0,
-      "fga": 0,
-      "fg3m": 0,
-      "fg3a": 0,
-      "ftm": 0,
-      "fta": 0,
-      "rebounds": 41,
-      "offRebounds": 9,
-      "defRebounds": 32,
-      "assists": 30,
-      "steals": 3,
-      "blocks": 3,
-      "turnovers": 13,
-      "fouls": 16
-    },
-    "highAltitude": false,
-    "altitudeAdjustment": 0,
-    "gamePace": -1,
-    "homePossessions": -1,
-    "awayPossessions": -1,
-    "homeAdvanced": {
-      "pace": -1,
+      "pace": -0.5,
       "offRtg": null,
       "defRtg": null,
       "netRtg": null,
       "efg": null,
       "ts": null,
       "tovPct": 100,
-      "orbPct": 30.434782608695656,
+      "orbPct": 28.205128205128204,
       "ftFga": null
     },
     "awayAdvanced": {
-      "pace": -1,
+      "pace": -0.5,
       "offRtg": null,
       "defRtg": null,
       "netRtg": null,
       "efg": null,
       "ts": null,
       "tovPct": 100,
-      "orbPct": 20.454545454545457,
+      "orbPct": 19.51219512195122,
       "ftFga": null
     }
   },
   {
-    "gameId": "401910228",
-    "date": "2026-12-31T20:00Z",
+    "gameId": "401910237",
+    "date": "2027-01-02T00:30Z",
     "status": "STATUS_FINAL",
     "homeTeam": {
-      "id": "5",
-      "name": "Cleveland Cavaliers",
-      "abbreviation": "CLE",
-      "score": "135",
-      "record": "16-18"
+      "id": "28",
+      "name": "Toronto Raptors",
+      "abbreviation": "TOR",
+      "score": "130",
+      "record": "15-19"
     },
     "awayTeam": {
       "id": "12",
       "name": "LA Clippers",
       "abbreviation": "LAC",
-      "score": "123",
-      "record": "6-27"
+      "score": "95",
+      "record": "6-28"
     },
-    "venue": "Rocket Arena",
-    "attendance": 0,
+    "venue": "Scotiabank Arena",
+    "attendance": 18606,
     "homeStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 48,
+      "offRebounds": 11,
+      "defRebounds": 37,
+      "assists": 34,
+      "steals": 16,
+      "blocks": 6,
+      "turnovers": 8,
+      "fouls": 20
+    },
+    "awayStats": {
       "fgm": 0,
       "fga": 0,
       "fg3m": 0,
@@ -189,427 +205,11 @@
       "rebounds": 42,
       "offRebounds": 9,
       "defRebounds": 33,
-      "assists": 29,
-      "steals": 8,
-      "blocks": 7,
-      "turnovers": 10,
-      "fouls": 24
-    },
-    "awayStats": {
-      "fgm": 0,
-      "fga": 0,
-      "fg3m": 0,
-      "fg3a": 0,
-      "ftm": 0,
-      "fta": 0,
-      "rebounds": 36,
-      "offRebounds": 9,
-      "defRebounds": 27,
-      "assists": 25,
-      "steals": 8,
+      "assists": 22,
+      "steals": 3,
       "blocks": 3,
-      "turnovers": 13,
-      "fouls": 17
-    },
-    "highAltitude": false,
-    "altitudeAdjustment": 0,
-    "gamePace": 2.5,
-    "homePossessions": 2.5,
-    "awayPossessions": 2.5,
-    "homeAdvanced": {
-      "pace": 2.5,
-      "offRtg": 0,
-      "defRtg": 0,
-      "netRtg": null,
-      "efg": null,
-      "ts": null,
-      "tovPct": 100,
-      "orbPct": 25,
-      "ftFga": null
-    },
-    "awayAdvanced": {
-      "pace": 2.5,
-      "offRtg": 0,
-      "defRtg": 0,
-      "netRtg": null,
-      "efg": null,
-      "ts": null,
-      "tovPct": 100,
-      "orbPct": 21.428571428571427,
-      "ftFga": null
-    }
-  },
-  {
-    "gameId": "401910229",
-    "date": "2026-12-31T20:00Z",
-    "status": "STATUS_FINAL",
-    "homeTeam": {
-      "id": "11",
-      "name": "Indiana Pacers",
-      "abbreviation": "IND",
-      "score": "110",
-      "record": "15-19"
-    },
-    "awayTeam": {
-      "id": "19",
-      "name": "Orlando Magic",
-      "abbreviation": "ORL",
-      "score": "135",
-      "record": "18-15"
-    },
-    "venue": "Gainbridge Fieldhouse",
-    "attendance": 0,
-    "homeStats": {
-      "fgm": 0,
-      "fga": 0,
-      "fg3m": 0,
-      "fg3a": 0,
-      "ftm": 0,
-      "fta": 0,
-      "rebounds": 35,
-      "offRebounds": 8,
-      "defRebounds": 27,
-      "assists": 34,
-      "steals": 7,
-      "blocks": 4,
-      "turnovers": 15,
+      "turnovers": 20,
       "fouls": 23
-    },
-    "awayStats": {
-      "fgm": 0,
-      "fga": 0,
-      "fg3m": 0,
-      "fg3a": 0,
-      "ftm": 0,
-      "fta": 0,
-      "rebounds": 41,
-      "offRebounds": 8,
-      "defRebounds": 33,
-      "assists": 40,
-      "steals": 7,
-      "blocks": 1,
-      "turnovers": 11,
-      "fouls": 21
-    },
-    "highAltitude": false,
-    "altitudeAdjustment": 0,
-    "gamePace": 5,
-    "homePossessions": 5,
-    "awayPossessions": 5,
-    "homeAdvanced": {
-      "pace": 5,
-      "offRtg": 0,
-      "defRtg": 0,
-      "netRtg": null,
-      "efg": null,
-      "ts": null,
-      "tovPct": 100,
-      "orbPct": 19.51219512195122,
-      "ftFga": null
-    },
-    "awayAdvanced": {
-      "pace": 5,
-      "offRtg": 0,
-      "defRtg": 0,
-      "netRtg": null,
-      "efg": null,
-      "ts": null,
-      "tovPct": 100,
-      "orbPct": 22.857142857142858,
-      "ftFga": null
-    }
-  },
-  {
-    "gameId": "401910230",
-    "date": "2026-12-31T21:00Z",
-    "status": "STATUS_FINAL",
-    "homeTeam": {
-      "id": "16",
-      "name": "Minnesota Timberwolves",
-      "abbreviation": "MIN",
-      "score": "114",
-      "record": "22-13"
-    },
-    "awayTeam": {
-      "id": "7",
-      "name": "Denver Nuggets",
-      "abbreviation": "DEN",
-      "score": "123",
-      "record": "19-13"
-    },
-    "venue": "Target Center",
-    "attendance": 18978,
-    "homeStats": {
-      "fgm": 0,
-      "fga": 0,
-      "fg3m": 0,
-      "fg3a": 0,
-      "ftm": 0,
-      "fta": 0,
-      "rebounds": 52,
-      "offRebounds": 19,
-      "defRebounds": 33,
-      "assists": 32,
-      "steals": 9,
-      "blocks": 4,
-      "turnovers": 17,
-      "fouls": 25
-    },
-    "awayStats": {
-      "fgm": 0,
-      "fga": 0,
-      "fg3m": 0,
-      "fg3a": 0,
-      "ftm": 0,
-      "fta": 0,
-      "rebounds": 39,
-      "offRebounds": 8,
-      "defRebounds": 31,
-      "assists": 28,
-      "steals": 14,
-      "blocks": 6,
-      "turnovers": 12,
-      "fouls": 20
-    },
-    "highAltitude": false,
-    "altitudeAdjustment": 0,
-    "gamePace": 1,
-    "homePossessions": 1,
-    "awayPossessions": 1,
-    "homeAdvanced": {
-      "pace": 1,
-      "offRtg": 0,
-      "defRtg": 0,
-      "netRtg": null,
-      "efg": null,
-      "ts": null,
-      "tovPct": 100,
-      "orbPct": 38,
-      "ftFga": null
-    },
-    "awayAdvanced": {
-      "pace": 1,
-      "offRtg": 0,
-      "defRtg": 0,
-      "netRtg": null,
-      "efg": null,
-      "ts": null,
-      "tovPct": 100,
-      "orbPct": 19.51219512195122,
-      "ftFga": null
-    }
-  },
-  {
-    "gameId": "401910231",
-    "date": "2026-12-31T23:00Z",
-    "status": "STATUS_FINAL",
-    "homeTeam": {
-      "id": "23",
-      "name": "Sacramento Kings",
-      "abbreviation": "SAC",
-      "score": "105",
-      "record": "4-28"
-    },
-    "awayTeam": {
-      "id": "17",
-      "name": "Brooklyn Nets",
-      "abbreviation": "BKN",
-      "score": "129",
-      "record": "13-21"
-    },
-    "venue": "Golden 1 Center",
-    "attendance": 15455,
-    "homeStats": {
-      "fgm": 0,
-      "fga": 0,
-      "fg3m": 0,
-      "fg3a": 0,
-      "ftm": 0,
-      "fta": 0,
-      "rebounds": 47,
-      "offRebounds": 15,
-      "defRebounds": 32,
-      "assists": 20,
-      "steals": 3,
-      "blocks": 4,
-      "turnovers": 16,
-      "fouls": 19
-    },
-    "awayStats": {
-      "fgm": 0,
-      "fga": 0,
-      "fg3m": 0,
-      "fg3a": 0,
-      "ftm": 0,
-      "fta": 0,
-      "rebounds": 34,
-      "offRebounds": 8,
-      "defRebounds": 26,
-      "assists": 30,
-      "steals": 7,
-      "blocks": 5,
-      "turnovers": 7,
-      "fouls": 19
-    },
-    "highAltitude": false,
-    "altitudeAdjustment": 0,
-    "gamePace": 0,
-    "homePossessions": 0,
-    "awayPossessions": 0,
-    "homeAdvanced": {
-      "pace": 0,
-      "offRtg": null,
-      "defRtg": null,
-      "netRtg": null,
-      "efg": null,
-      "ts": null,
-      "tovPct": 100,
-      "orbPct": 36.58536585365854,
-      "ftFga": null
-    },
-    "awayAdvanced": {
-      "pace": 0,
-      "offRtg": null,
-      "defRtg": null,
-      "netRtg": null,
-      "efg": null,
-      "ts": null,
-      "tovPct": 100,
-      "orbPct": 20,
-      "ftFga": null
-    }
-  },
-  {
-    "gameId": "401910232",
-    "date": "2027-01-01T01:00Z",
-    "status": "STATUS_FINAL",
-    "homeTeam": {
-      "id": "3",
-      "name": "New Orleans Pelicans",
-      "abbreviation": "NO",
-      "score": "111",
-      "record": "8-28"
-    },
-    "awayTeam": {
-      "id": "13",
-      "name": "Los Angeles Lakers",
-      "abbreviation": "LAL",
-      "score": "116",
-      "record": "26-8"
-    },
-    "venue": "Smoothie King Center",
-    "attendance": 16470,
-    "homeStats": {
-      "fgm": 0,
-      "fga": 0,
-      "fg3m": 0,
-      "fg3a": 0,
-      "ftm": 0,
-      "fta": 0,
-      "rebounds": 44,
-      "offRebounds": 15,
-      "defRebounds": 29,
-      "assists": 17,
-      "steals": 13,
-      "blocks": 4,
-      "turnovers": 15,
-      "fouls": 23
-    },
-    "awayStats": {
-      "fgm": 0,
-      "fga": 0,
-      "fg3m": 0,
-      "fg3a": 0,
-      "ftm": 0,
-      "fta": 0,
-      "rebounds": 35,
-      "offRebounds": 10,
-      "defRebounds": 25,
-      "assists": 26,
-      "steals": 12,
-      "blocks": 6,
-      "turnovers": 16,
-      "fouls": 23
-    },
-    "highAltitude": false,
-    "altitudeAdjustment": 0,
-    "gamePace": 3,
-    "homePossessions": 3,
-    "awayPossessions": 3,
-    "homeAdvanced": {
-      "pace": 3,
-      "offRtg": 0,
-      "defRtg": 0,
-      "netRtg": null,
-      "efg": null,
-      "ts": null,
-      "tovPct": 100,
-      "orbPct": 37.5,
-      "ftFga": null
-    },
-    "awayAdvanced": {
-      "pace": 3,
-      "offRtg": 0,
-      "defRtg": 0,
-      "netRtg": null,
-      "efg": null,
-      "ts": null,
-      "tovPct": 100,
-      "orbPct": 25.64102564102564,
-      "ftFga": null
-    }
-  },
-  {
-    "gameId": "401910233",
-    "date": "2027-01-01T01:00Z",
-    "status": "STATUS_FINAL",
-    "homeTeam": {
-      "id": "25",
-      "name": "Oklahoma City Thunder",
-      "abbreviation": "OKC",
-      "score": "114",
-      "record": "20-14"
-    },
-    "awayTeam": {
-      "id": "14",
-      "name": "Miami Heat",
-      "abbreviation": "MIA",
-      "score": "109",
-      "record": "20-14"
-    },
-    "venue": "Paycom Center",
-    "attendance": 18203,
-    "homeStats": {
-      "fgm": 0,
-      "fga": 0,
-      "fg3m": 0,
-      "fg3a": 0,
-      "ftm": 0,
-      "fta": 0,
-      "rebounds": 37,
-      "offRebounds": 7,
-      "defRebounds": 30,
-      "assists": 24,
-      "steals": 5,
-      "blocks": 1,
-      "turnovers": 7,
-      "fouls": 21
-    },
-    "awayStats": {
-      "fgm": 0,
-      "fga": 0,
-      "fg3m": 0,
-      "fg3a": 0,
-      "ftm": 0,
-      "fta": 0,
-      "rebounds": 40,
-      "offRebounds": 7,
-      "defRebounds": 33,
-      "assists": 24,
-      "steals": 3,
-      "blocks": 8,
-      "turnovers": 15,
-      "fouls": 27
     },
     "highAltitude": false,
     "altitudeAdjustment": 0,
@@ -624,7 +224,7 @@
       "efg": null,
       "ts": null,
       "tovPct": 100,
-      "orbPct": 17.5,
+      "orbPct": 25,
       "ftFga": null
     },
     "awayAdvanced": {
@@ -635,30 +235,30 @@
       "efg": null,
       "ts": null,
       "tovPct": 100,
-      "orbPct": 18.91891891891892,
+      "orbPct": 19.565217391304348,
       "ftFga": null
     }
   },
   {
-    "gameId": "401910234",
-    "date": "2027-01-01T02:00Z",
+    "gameId": "401910238",
+    "date": "2027-01-02T01:00Z",
     "status": "STATUS_FINAL",
     "homeTeam": {
-      "id": "21",
-      "name": "Phoenix Suns",
-      "abbreviation": "PHX",
-      "score": "121",
-      "record": "18-16"
+      "id": "15",
+      "name": "Milwaukee Bucks",
+      "abbreviation": "MIL",
+      "score": "101",
+      "record": "5-31"
     },
     "awayTeam": {
-      "id": "18",
-      "name": "New York Knicks",
-      "abbreviation": "NY",
-      "score": "102",
-      "record": "17-17"
+      "id": "20",
+      "name": "Philadelphia 76ers",
+      "abbreviation": "PHI",
+      "score": "113",
+      "record": "23-12"
     },
-    "venue": "Mortgage Matchup Center",
-    "attendance": 17071,
+    "venue": "Fiserv Forum",
+    "attendance": 17341,
     "homeStats": {
       "fgm": 0,
       "fga": 0,
@@ -666,14 +266,14 @@
       "fg3a": 0,
       "ftm": 0,
       "fta": 0,
-      "rebounds": 48,
-      "offRebounds": 18,
-      "defRebounds": 30,
-      "assists": 28,
-      "steals": 7,
-      "blocks": 1,
-      "turnovers": 9,
-      "fouls": 24
+      "rebounds": 43,
+      "offRebounds": 14,
+      "defRebounds": 29,
+      "assists": 17,
+      "steals": 5,
+      "blocks": 2,
+      "turnovers": 11,
+      "fouls": 22
     },
     "awayStats": {
       "fgm": 0,
@@ -682,177 +282,429 @@
       "fg3a": 0,
       "ftm": 0,
       "fta": 0,
-      "rebounds": 35,
-      "offRebounds": 11,
-      "defRebounds": 24,
-      "assists": 18,
-      "steals": 7,
-      "blocks": 4,
-      "turnovers": 12,
-      "fouls": 21
+      "rebounds": 36,
+      "offRebounds": 8,
+      "defRebounds": 28,
+      "assists": 25,
+      "steals": 5,
+      "blocks": 1,
+      "turnovers": 9,
+      "fouls": 17
     },
     "highAltitude": false,
     "altitudeAdjustment": 0,
-    "gamePace": -4,
-    "homePossessions": -4,
-    "awayPossessions": -4,
+    "gamePace": -1,
+    "homePossessions": -1,
+    "awayPossessions": -1,
     "homeAdvanced": {
-      "pace": -4,
+      "pace": -1,
       "offRtg": null,
       "defRtg": null,
       "netRtg": null,
       "efg": null,
       "ts": null,
       "tovPct": 100,
-      "orbPct": 42.857142857142854,
+      "orbPct": 33.33333333333333,
       "ftFga": null
     },
     "awayAdvanced": {
-      "pace": -4,
+      "pace": -1,
       "offRtg": null,
       "defRtg": null,
       "netRtg": null,
       "efg": null,
       "ts": null,
       "tovPct": 100,
-      "orbPct": 26.82926829268293,
+      "orbPct": 21.62162162162162,
       "ftFga": null
     }
   },
   {
-    "gameId": "401910235",
-    "date": "2027-01-01T22:00Z",
-    "status": "STATUS_SCHEDULED",
-    "homeTeam": {
-      "id": "27",
-      "name": "Washington Wizards",
-      "abbreviation": "WSH",
-      "score": "0",
-      "record": "12-22"
-    },
-    "awayTeam": {
-      "id": "24",
-      "name": "San Antonio Spurs",
-      "abbreviation": "SA",
-      "score": "0",
-      "record": "30-6"
-    },
-    "venue": "Capital One Arena",
-    "attendance": 0,
-    "highAltitude": false,
-    "altitudeAdjustment": 0
-  },
-  {
-    "gameId": "401910236",
-    "date": "2027-01-02T00:30Z",
-    "status": "STATUS_SCHEDULED",
-    "homeTeam": {
-      "id": "8",
-      "name": "Detroit Pistons",
-      "abbreviation": "DET",
-      "score": "0",
-      "record": "20-13"
-    },
-    "awayTeam": {
-      "id": "19",
-      "name": "Orlando Magic",
-      "abbreviation": "ORL",
-      "score": "0",
-      "record": "18-15"
-    },
-    "venue": "Little Caesars Arena",
-    "attendance": 0,
-    "highAltitude": false,
-    "altitudeAdjustment": 0
-  },
-  {
-    "gameId": "401910237",
-    "date": "2027-01-02T00:30Z",
-    "status": "STATUS_SCHEDULED",
-    "homeTeam": {
-      "id": "28",
-      "name": "Toronto Raptors",
-      "abbreviation": "TOR",
-      "score": "0",
-      "record": "14-19"
-    },
-    "awayTeam": {
-      "id": "12",
-      "name": "LA Clippers",
-      "abbreviation": "LAC",
-      "score": "0",
-      "record": "6-27"
-    },
-    "venue": "Scotiabank Arena",
-    "attendance": 0,
-    "highAltitude": false,
-    "altitudeAdjustment": 0
-  },
-  {
-    "gameId": "401910238",
-    "date": "2027-01-02T01:00Z",
-    "status": "STATUS_SCHEDULED",
-    "homeTeam": {
-      "id": "15",
-      "name": "Milwaukee Bucks",
-      "abbreviation": "MIL",
-      "score": "0",
-      "record": "5-30"
-    },
-    "awayTeam": {
-      "id": "20",
-      "name": "Philadelphia 76ers",
-      "abbreviation": "PHI",
-      "score": "0",
-      "record": "22-12"
-    },
-    "venue": "Fiserv Forum",
-    "attendance": 0,
-    "highAltitude": false,
-    "altitudeAdjustment": 0
-  },
-  {
     "gameId": "401910239",
     "date": "2027-01-02T01:30Z",
-    "status": "STATUS_SCHEDULED",
+    "status": "STATUS_FINAL",
     "homeTeam": {
       "id": "10",
       "name": "Houston Rockets",
       "abbreviation": "HOU",
+      "score": "104",
+      "record": "22-12"
+    },
+    "awayTeam": {
+      "id": "6",
+      "name": "Dallas Mavericks",
+      "abbreviation": "DAL",
+      "score": "114",
+      "record": "21-11"
+    },
+    "venue": "Toyota Center (Houston)",
+    "attendance": 18055,
+    "homeStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 37,
+      "offRebounds": 10,
+      "defRebounds": 27,
+      "assists": 29,
+      "steals": 5,
+      "blocks": 4,
+      "turnovers": 18,
+      "fouls": 22
+    },
+    "awayStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 45,
+      "offRebounds": 16,
+      "defRebounds": 29,
+      "assists": 25,
+      "steals": 16,
+      "blocks": 3,
+      "turnovers": 11,
+      "fouls": 21
+    },
+    "highAltitude": false,
+    "altitudeAdjustment": 0,
+    "gamePace": 1.5,
+    "homePossessions": 1.5,
+    "awayPossessions": 1.5,
+    "homeAdvanced": {
+      "pace": 1.5,
+      "offRtg": 0,
+      "defRtg": 0,
+      "netRtg": null,
+      "efg": null,
+      "ts": null,
+      "tovPct": 100,
+      "orbPct": 25.64102564102564,
+      "ftFga": null
+    },
+    "awayAdvanced": {
+      "pace": 1.5,
+      "offRtg": 0,
+      "defRtg": 0,
+      "netRtg": null,
+      "efg": null,
+      "ts": null,
+      "tovPct": 100,
+      "orbPct": 37.2093023255814,
+      "ftFga": null
+    }
+  },
+  {
+    "gameId": "401910240",
+    "date": "2027-01-02T02:30Z",
+    "status": "STATUS_FINAL",
+    "homeTeam": {
+      "id": "26",
+      "name": "Utah Jazz",
+      "abbreviation": "UTAH",
+      "score": "107",
+      "record": "9-26"
+    },
+    "awayTeam": {
+      "id": "2",
+      "name": "Boston Celtics",
+      "abbreviation": "BOS",
+      "score": "121",
+      "record": "26-8"
+    },
+    "venue": "Delta Center",
+    "attendance": 17867,
+    "homeStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 38,
+      "offRebounds": 8,
+      "defRebounds": 30,
+      "assists": 29,
+      "steals": 9,
+      "blocks": 3,
+      "turnovers": 11,
+      "fouls": 23
+    },
+    "awayStats": {
+      "fgm": 0,
+      "fga": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "rebounds": 46,
+      "offRebounds": 10,
+      "defRebounds": 36,
+      "assists": 28,
+      "steals": 5,
+      "blocks": 5,
+      "turnovers": 12,
+      "fouls": 22
+    },
+    "highAltitude": false,
+    "altitudeAdjustment": 0,
+    "gamePace": 2.5,
+    "homePossessions": 2.5,
+    "awayPossessions": 2.5,
+    "homeAdvanced": {
+      "pace": 2.5,
+      "offRtg": 0,
+      "defRtg": 0,
+      "netRtg": null,
+      "efg": null,
+      "ts": null,
+      "tovPct": 100,
+      "orbPct": 18.181818181818183,
+      "ftFga": null
+    },
+    "awayAdvanced": {
+      "pace": 2.5,
+      "offRtg": 0,
+      "defRtg": 0,
+      "netRtg": null,
+      "efg": null,
+      "ts": null,
+      "tovPct": 100,
+      "orbPct": 25,
+      "ftFga": null
+    }
+  },
+  {
+    "gameId": "401910241",
+    "date": "2027-01-02T18:00Z",
+    "status": "STATUS_IN_PROGRESS",
+    "homeTeam": {
+      "id": "30",
+      "name": "Charlotte Hornets",
+      "abbreviation": "CHA",
+      "score": "42",
+      "record": "14-19"
+    },
+    "awayTeam": {
+      "id": "5",
+      "name": "Cleveland Cavaliers",
+      "abbreviation": "CLE",
+      "score": "47",
+      "record": "16-18"
+    },
+    "venue": "Spectrum Center",
+    "attendance": 0,
+    "highAltitude": false,
+    "altitudeAdjustment": 0
+  },
+  {
+    "gameId": "401910242",
+    "date": "2027-01-02T22:00Z",
+    "status": "STATUS_SCHEDULED",
+    "homeTeam": {
+      "id": "7",
+      "name": "Denver Nuggets",
+      "abbreviation": "DEN",
       "score": "0",
-      "record": "22-11"
+      "record": "19-13"
+    },
+    "awayTeam": {
+      "id": "18",
+      "name": "New York Knicks",
+      "abbreviation": "NY",
+      "score": "0",
+      "record": "17-17"
+    },
+    "venue": "Ball Arena",
+    "attendance": 0,
+    "highAltitude": true,
+    "altitudeAdjustment": 2.5
+  },
+  {
+    "gameId": "401910243",
+    "date": "2027-01-03T00:00Z",
+    "status": "STATUS_SCHEDULED",
+    "homeTeam": {
+      "id": "11",
+      "name": "Indiana Pacers",
+      "abbreviation": "IND",
+      "score": "0",
+      "record": "15-19"
+    },
+    "awayTeam": {
+      "id": "16",
+      "name": "Minnesota Timberwolves",
+      "abbreviation": "MIN",
+      "score": "0",
+      "record": "22-13"
+    },
+    "venue": "Gainbridge Fieldhouse",
+    "attendance": 0,
+    "highAltitude": false,
+    "altitudeAdjustment": 0
+  },
+  {
+    "gameId": "401910244",
+    "date": "2027-01-03T00:00Z",
+    "status": "STATUS_SCHEDULED",
+    "homeTeam": {
+      "id": "3",
+      "name": "New Orleans Pelicans",
+      "abbreviation": "NO",
+      "score": "0",
+      "record": "8-28"
+    },
+    "awayTeam": {
+      "id": "14",
+      "name": "Miami Heat",
+      "abbreviation": "MIA",
+      "score": "0",
+      "record": "20-14"
+    },
+    "venue": "Smoothie King Center",
+    "attendance": 0,
+    "highAltitude": false,
+    "altitudeAdjustment": 0
+  },
+  {
+    "gameId": "401910245",
+    "date": "2027-01-03T00:30Z",
+    "status": "STATUS_SCHEDULED",
+    "homeTeam": {
+      "id": "1",
+      "name": "Atlanta Hawks",
+      "abbreviation": "ATL",
+      "score": "0",
+      "record": "20-13"
     },
     "awayTeam": {
       "id": "6",
       "name": "Dallas Mavericks",
       "abbreviation": "DAL",
       "score": "0",
-      "record": "20-11"
+      "record": "21-11"
     },
-    "venue": "Toyota Center (Houston)",
+    "venue": "State Farm Arena",
     "attendance": 0,
     "highAltitude": false,
     "altitudeAdjustment": 0
   },
   {
-    "gameId": "401910240",
-    "date": "2027-01-02T02:30Z",
+    "gameId": "401910246",
+    "date": "2027-01-03T01:00Z",
     "status": "STATUS_SCHEDULED",
     "homeTeam": {
+      "id": "4",
+      "name": "Chicago Bulls",
+      "abbreviation": "CHI",
+      "score": "0",
+      "record": "13-20"
+    },
+    "awayTeam": {
+      "id": "13",
+      "name": "Los Angeles Lakers",
+      "abbreviation": "LAL",
+      "score": "0",
+      "record": "26-8"
+    },
+    "venue": "United Center",
+    "attendance": 0,
+    "highAltitude": false,
+    "altitudeAdjustment": 0
+  },
+  {
+    "gameId": "401910247",
+    "date": "2027-01-03T01:00Z",
+    "status": "STATUS_SCHEDULED",
+    "homeTeam": {
+      "id": "25",
+      "name": "Oklahoma City Thunder",
+      "abbreviation": "OKC",
+      "score": "0",
+      "record": "20-14"
+    },
+    "awayTeam": {
       "id": "26",
       "name": "Utah Jazz",
       "abbreviation": "UTAH",
       "score": "0",
-      "record": "9-25"
+      "record": "9-26"
+    },
+    "venue": "Paycom Center",
+    "attendance": 0,
+    "highAltitude": false,
+    "altitudeAdjustment": 0
+  },
+  {
+    "gameId": "401910248",
+    "date": "2027-01-03T01:30Z",
+    "status": "STATUS_SCHEDULED",
+    "homeTeam": {
+      "id": "9",
+      "name": "Golden State Warriors",
+      "abbreviation": "GS",
+      "score": "0",
+      "record": "17-17"
+    },
+    "awayTeam": {
+      "id": "17",
+      "name": "Brooklyn Nets",
+      "abbreviation": "BKN",
+      "score": "0",
+      "record": "13-21"
+    },
+    "venue": "Chase Center",
+    "attendance": 0,
+    "highAltitude": false,
+    "altitudeAdjustment": 0
+  },
+  {
+    "gameId": "401910249",
+    "date": "2027-01-03T02:00Z",
+    "status": "STATUS_SCHEDULED",
+    "homeTeam": {
+      "id": "21",
+      "name": "Phoenix Suns",
+      "abbreviation": "PHX",
+      "score": "0",
+      "record": "18-16"
+    },
+    "awayTeam": {
+      "id": "23",
+      "name": "Sacramento Kings",
+      "abbreviation": "SAC",
+      "score": "0",
+      "record": "4-28"
+    },
+    "venue": "Mortgage Matchup Center",
+    "attendance": 0,
+    "highAltitude": false,
+    "altitudeAdjustment": 0
+  },
+  {
+    "gameId": "401910250",
+    "date": "2027-01-03T03:00Z",
+    "status": "STATUS_SCHEDULED",
+    "homeTeam": {
+      "id": "22",
+      "name": "Portland Trail Blazers",
+      "abbreviation": "POR",
+      "score": "0",
+      "record": "18-15"
     },
     "awayTeam": {
       "id": "2",
       "name": "Boston Celtics",
       "abbreviation": "BOS",
       "score": "0",
-      "record": "25-8"
+      "record": "26-8"
     },
-    "venue": "Delta Center",
+    "venue": "Moda Center",
     "attendance": 0,
     "highAltitude": false,
     "altitudeAdjustment": 0
